@@ -1,0 +1,12 @@
+{
+ "render_studio": {"ca": "Render Studio", "es": "Render Studio", "en": "Render Studio"},
+ "asset_manager": {"ca": "Biblioteca de Render Studio", "es": "Biblioteca de Render Studio", "en": "Render Studio Library"},
+ "ikea_models": {"ca": "Biblioteca: mobles d'IKEA (no oficial)", "es": "Biblioteca: muebles de IKEA (no oficial)", "en": "Library: IKEA furniture (unofficial)"},
+ "bim_finder": {"ca": "Biblioteca: objectes BIM (no oficial)", "es": "Biblioteca: objetos BIM (no oficial)", "en": "Library: BIM objects (unofficial)"},
+ "visita_virtual": {"ca": "Render Studio 360 Tour", "es": "Render Studio 360 Tour", "en": "Render Studio 360 Tour"},
+ "dc_tools": {"ca": "Components dinàmics: opcions i fórmules", "es": "Componentes dinámicos: opciones y fórmulas", "en": "Dynamic components: options and formulas"},
+ "skp_dc_import": {"ca": "Components paramètrics des de .skp", "es": "Componentes paramétricos desde .skp", "en": "Parametric components from .skp"},
+ "livepath": {"ca": "LivePath", "es": "LivePath", "en": "LivePath"},
+ "cte_stairs": {"ca": "CTE Escales i rampes", "es": "CTE Escaleras y rampas", "en": "CTE Stairs and ramps"},
+ "plant_studio": {"ca": "Plant Studio", "es": "Plant Studio", "en": "Plant Studio"}
+}

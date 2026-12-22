@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Render Studio · Extensiones para IngeTrazo</title><link rel="alternate" hreflang="ca" href="../ca/render-studio.html"><link rel="alternate" hreflang="es" href="../es/render-studio.html"><link rel="alternate" hreflang="en" href="../en/render-studio.html"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Renders fotográficos desde IngeTrazo: eliges una luz y un estilo, te mueves por una vista previa en vivo y haces la captura. Después puedes retocarla sin volver a renderizar."><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" href="../estil.css"></head><body><a class="salta" href="#main">Saltar al contenido</a><header class="marge"><div class="dins cap"><a class="marca" href="../es/index.html">Extensiones para IngeTrazo</a><nav><a href="../es/index.html#extensions">Extensiones</a><a href="../es/novetats.html">Novedades</a><a href="../es/avancades.html">Versiones avanzadas</a></nav><div class="llengues" role="group" aria-label="Idioma"><a href="../ca/render-studio.html" lang="ca" hreflang="ca">Català</a><a href="../es/render-studio.html" lang="es" hreflang="es" aria-current=page>Castellano</a><a href="../en/render-studio.html" lang="en" hreflang="en">English</a></div></div></header>
+<main id=main><div class="marge"><article class="doc dins"><header><h1>Render Studio</h1><p>Renders fotográficos desde IngeTrazo: eliges una luz y un estilo, te mueves por una vista previa en vivo y haces la captura. Después puedes retocarla sin volver a renderizar.</p></header><div class="cos"><figure><img src="../img/render-studio.webp" alt="El panel de Render Studio dentro de IngeTrazo" loading="lazy"><figcaption>El panel, con los ocho preajustes (interfaz en catalán). Modelo: Pabellón de Barcelona.</figcaption></figure>
+<h2 id="render-studio-s1">Qué necesitas</h2>
+<ul>
+<li><strong>IngeTrazo 0.6.5 o posterior</strong> ya incluye Render Studio. Para tener una versión más nueva, instálala desde el gestor de extensiones.</li>
+<li><strong>Blender 4.2 o posterior.</strong> Si IngeTrazo no lo encuentra, el panel lo dice arriba y te ayuda a elegirlo o a descargarlo.</li>
+</ul>
+<h2 id="render-studio-s2">La primera imagen</h2>
+<ol>
+<li>Abre el panel desde el menú <strong>Extensiones</strong>.</li>
+<li>En la pestaña <strong>Principal</strong>, elige una luz: Sol, Nubes, Hora dorada, Noche o Interior. También puedes partir de un preajuste.</li>
+<li>Pulsa <strong>Vista previa</strong> y mueve la cámara como en la vista 3D.</li>
+<li>Cuando te guste, pulsa <strong>Captura</strong>.</li>
+</ol>
+<figure><img src="../img/vista-previa.webp" alt="La ventana de vista previa" loading="lazy"><figcaption>La vista previa mantiene Blender abierto y sigue lo que haces en el dibujo.</figcaption></figure>
+<p>Dos interruptores deciden qué sigue la vista previa: <strong>Seguir la cámara</strong> y <strong>Seguir los cambios</strong>. Si los apagas, <strong>Actualizar</strong> trae los cambios una sola vez.</p>
+<h2 id="render-studio-s3">El panel</h2>
+<ul>
+<li><strong>Principal:</strong> preajustes, luz, cámara y calidad.</li>
+<li><strong>Estilo:</strong> superficie, contornos y acabado. Se combinan: maqueta blanca con contornos, boceto sobre papel, acuarela, rayos X.</li>
+<li><strong>Entorno:</strong> sol y cielo, sombras, fondo, suelo, horizonte y niebla.</li>
+<li><strong>Sección:</strong> los planos de corte del dibujo, con la tapa y el contorno del corte.</li>
+<li><strong>Salida:</strong> proyección, tamaño, formato, capas de postprocesado y qué se renderiza.</li>
+</ul>
+<p>El <strong>modo experto</strong> añade una pestaña con todos los ajustes y un buscador. El ojo de cada ajuste decide si también aparece en su pestaña.</p>
+<div class="tira">
+<figure><img src="../img/estil-maqueta.webp" alt="Maqueta blanca" loading="lazy"><figcaption>Maqueta blanca</figcaption></figure>
+<figure><img src="../img/estil-esbos.webp" alt="Boceto" loading="lazy"><figcaption>Boceto</figcaption></figure>
+<figure><img src="../img/estil-analisi.webp" alt="Análisis de luz" loading="lazy"><figcaption>Análisis de luz, en lux</figcaption></figure>
+</div>
+<h2 id="render-studio-s4">Materiales y luces</h2>
+<p><strong>Materiales</strong> abre los materiales del modelo con sus ajustes de render: tipo, color, relieve, reflejo y transparencia. Si descargas un juego de texturas (de Poly Haven o ambientCG, por ejemplo), Render Studio encuentra los mapas y los usa por sí solo.</p>
+<p><strong>Luces</strong> tiene cuatro clases: puntual, foco, área y sol. Hay luces preparadas, desde una vela hasta una farola. Se colocan con un clic en la vista 3D y, desde la 0.38.0, son objetos del dibujo: puedes moverlas, girarlas y copiarlas.</p>
+<figure><img src="../img/editor-materials.webp" alt="El editor de materiales" loading="lazy"><figcaption>El editor de materiales con la trama de tejido.</figcaption></figure>
+<h2 id="render-studio-s5">Retocar la imagen terminada</h2>
+<p>Cuando acaba la captura, la misma ventana permite cambiar la exposición, el contraste, la saturación, la calidez y los contornos al instante. Si en <strong>Salida</strong> marcas las <strong>capas de postprocesado</strong>, hay tres tarjetas más:</p>
+<ul>
+<li><strong>Distancia:</strong> niebla, desenfoque y un cielo nuevo.</li>
+<li><strong>Material:</strong> haz clic en un material de la imagen y cambia su color.</li>
+<li><strong>Luz:</strong> sube o baja la luz directa, la rebotada y los reflejos.</li>
+</ul>
+<p>También puede guardar un PSD de 16 bits con las capas. Se ha probado con GIMP 3.2, pero no con Krita ni con Photoshop.</p>
+<figure><img src="../img/retoc.webp" alt="Retoque de una imagen terminada" loading="lazy"><figcaption>Los contornos son líneas vectoriales hasta que guardas la imagen.</figcaption></figure>
+<h2 id="render-studio-s6">Escenas, panorámicas y vídeo</h2>
+<p>En <strong>Salida</strong>, en <strong>Qué renderizar</strong>, eliges la vista actual, las escenas marcadas o un <strong>vídeo</strong> MP4 en el que la cámara va de una escena a otra. Primero calcula cuánto tardará, y un vídeo cancelado continúa donde estaba. Las panorámicas pueden ser planas o de 360°.</p><section class="fitxa"><h2>Instálala</h2><div class="taula"><table><thead><tr><th>Extensión</th><th>En el gestor de IngeTrazo</th><th>Avanzada</th></tr></thead><tbody><tr><td>Render Studio</td><td>0.37.0</td><td><a href="https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip">0.38.0</a></td></tr></tbody></table></div><p><a href="../es/avancades.html">Cómo se instalan</a> · <a href="https://github.com/moominot/ingetrazo-render-studio">Código y errores en GitHub</a></p></section></div><aside class="lateral"><h2>En esta página</h2><ul><li><a href="../es/render-studio.html#render-studio-s1">Qué necesitas</a></li><li><a href="../es/render-studio.html#render-studio-s2">La primera imagen</a></li><li><a href="../es/render-studio.html#render-studio-s3">El panel</a></li><li><a href="../es/render-studio.html#render-studio-s4">Materiales y luces</a></li><li><a href="../es/render-studio.html#render-studio-s5">Retocar la imagen terminada</a></li><li><a href="../es/render-studio.html#render-studio-s6">Escenas, panorámicas y vídeo</a></li></ul><div class="altres"><h2>Otros manuales</h2><ul><li><a href="../es/biblioteca.html">Biblioteca de Render Studio</a></li><li><a href="../es/tour-360.html">Render Studio 360 Tour</a></li><li><a href="../es/components.html">Componentes dinámicos y archivos .skp</a></li><li><a href="../es/livepath.html">LivePath</a></li><li><a href="../es/cte.html">CTE Escaleras y rampas</a></li><li><a href="../es/plant-studio.html">Plant Studio</a></li></ul></div></aside></article></div></main>
+<footer class="peu marge"><div class="dins"><p>Web independiente, hecha por el autor de las extensiones. IngeTrazo es un proyecto de ingelibre.</p><p>Las extensiones son GPL-3.0 o posterior. <a href="https://github.com/moominot/ingetrazo-cataleg">GitHub</a></p></div></footer><script src="../web.js"></script></body></html>

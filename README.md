@@ -1,0 +1,20 @@
+# Extensions per a IngeTrazo: la web
+
+Manuals, novetats i versions avançades de les extensions, en català, castellà i anglès:
+**https://moominot.github.io/extensions-ingetrazo/**
+
+- `contingut/<llengua>/*.md`: els textos. La primera línia és el títol i la segona, l'entrada.
+- `dades/`: els textos de la portada, les targetes i les versions.
+- `estatic/`: l'estil, el codi i les imatges.
+- `docs/`: la web construïda, que és el que publica GitHub Pages. No s'edita a mà.
+
+Per actualitzar-la:
+
+```
+uv run --no-project python eines/versions.py
+uv run --no-project --with markdown==3.7 python eines/construeix.py
+```
+
+Les versions surten del [catàleg oficial](https://github.com/ingelibre/ingetrazo-extensions) i del [catàleg propi](https://github.com/moominot/ingetrazo-cataleg).
+
+La web és independent. IngeTrazo és un projecte d'[ingelibre](https://github.com/ingelibre/ingetrazo). Les figures de persones vénen de Microsoft Rocketbox (© 2020 Microsoft, llicència MIT).

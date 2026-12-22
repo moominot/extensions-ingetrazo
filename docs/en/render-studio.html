@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Render Studio · Extensions for IngeTrazo</title><link rel="alternate" hreflang="ca" href="../ca/render-studio.html"><link rel="alternate" hreflang="es" href="../es/render-studio.html"><link rel="alternate" hreflang="en" href="../en/render-studio.html"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Photographic renders from IngeTrazo: pick a light and a style, move around a live preview and press Render. Then retouch the picture without rendering again."><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" href="../estil.css"></head><body><a class="salta" href="#main">Skip to content</a><header class="marge"><div class="dins cap"><a class="marca" href="../en/index.html">Extensions for IngeTrazo</a><nav><a href="../en/index.html#extensions">Extensions</a><a href="../en/novetats.html">News</a><a href="../en/avancades.html">Early versions</a></nav><div class="llengues" role="group" aria-label="Language"><a href="../ca/render-studio.html" lang="ca" hreflang="ca">Català</a><a href="../es/render-studio.html" lang="es" hreflang="es">Castellano</a><a href="../en/render-studio.html" lang="en" hreflang="en" aria-current=page>English</a></div></div></header>
+<main id=main><div class="marge"><article class="doc dins"><header><h1>Render Studio</h1><p>Photographic renders from IngeTrazo: pick a light and a style, move around a live preview and press Render. Then retouch the picture without rendering again.</p></header><div class="cos"><figure><img src="../img/render-studio.webp" alt="The Render Studio panel in IngeTrazo" loading="lazy"><figcaption>The panel with its eight presets (interface in Catalan). Model: the Barcelona Pavilion.</figcaption></figure>
+<h2 id="render-studio-s1">What you need</h2>
+<ul>
+<li><strong>IngeTrazo 0.6.5 or later</strong> already includes Render Studio. To get a newer version, install it from the extension manager.</li>
+<li><strong>Blender 4.2 or later.</strong> If IngeTrazo cannot find it, the panel says so at the top and helps you choose or download it.</li>
+</ul>
+<h2 id="render-studio-s2">Your first picture</h2>
+<ol>
+<li>Open the panel from the <strong>Extensions</strong> menu.</li>
+<li>On the <strong>Main</strong> page, pick a light: Sunny, Cloudy, Golden hour, Night or Interior. You can also start from a preset.</li>
+<li>Press <strong>Preview</strong> and move the camera as in the 3D view.</li>
+<li>When you like it, press <strong>Render</strong>.</li>
+</ol>
+<figure><img src="../img/vista-previa.webp" alt="The preview window" loading="lazy"><figcaption>The preview keeps Blender open and follows what you do in the drawing.</figcaption></figure>
+<p>Two switches decide what the preview follows: <strong>Follow the camera</strong> and <strong>Follow changes</strong>. With them off, <strong>Update</strong> brings the changes in once.</p>
+<h2 id="render-studio-s3">The panel</h2>
+<ul>
+<li><strong>Main:</strong> presets, light, camera and quality.</li>
+<li><strong>Style:</strong> surface, outlines and finish. They combine: white model with outlines, sketch on paper, watercolour, X-ray.</li>
+<li><strong>Environment:</strong> sun and sky, shadows, background, ground, horizon and fog.</li>
+<li><strong>Section:</strong> the drawing's section planes, with the cap and outline of the cut.</li>
+<li><strong>Output:</strong> projection, size, format, post-processing layers and what to render.</li>
+</ul>
+<p><strong>Expert mode</strong> adds a page with every setting and a search box. The eye beside each setting decides whether it also shows on its own page.</p>
+<div class="tira">
+<figure><img src="../img/estil-maqueta.webp" alt="White model" loading="lazy"><figcaption>White model</figcaption></figure>
+<figure><img src="../img/estil-esbos.webp" alt="Sketch" loading="lazy"><figcaption>Sketch</figcaption></figure>
+<figure><img src="../img/estil-analisi.webp" alt="Light analysis" loading="lazy"><figcaption>Light analysis, in lux</figcaption></figure>
+</div>
+<h2 id="render-studio-s4">Materials and lights</h2>
+<p><strong>Materials</strong> opens the model's materials with their render settings: type, colour, relief, reflection and transparency. If you download a texture set (from Poly Haven or ambientCG, for example), Render Studio finds its maps and uses them by itself.</p>
+<p><strong>Lights</strong> has four kinds: point, spot, area and sun. Some come ready-made, from a candle to a street lamp. Place them with a click in the 3D view. Since 0.38.0 they are objects in the drawing, so you can move, turn and copy them.</p>
+<figure><img src="../img/editor-materials.webp" alt="The material editor" loading="lazy"><figcaption>The material editor with the fabric weave.</figcaption></figure>
+<h2 id="render-studio-s5">Retouching a finished picture</h2>
+<p>When the render ends, the same window changes exposure, contrast, saturation, warmth and outlines at once. If you tick the <strong>post-processing layers</strong> on the <strong>Output</strong> page, you get three more cards:</p>
+<ul>
+<li><strong>Distance:</strong> fog, blur and a new sky.</li>
+<li><strong>Material:</strong> click a material in the picture and change its colour.</li>
+<li><strong>Light:</strong> turn the direct light, the bounced light and the reflections up or down.</li>
+</ul>
+<p>It can also save a 16-bit PSD with the layers. This has been tried with GIMP 3.2, but not with Krita or Photoshop.</p>
+<figure><img src="../img/retoc.webp" alt="Retouching a finished picture" loading="lazy"><figcaption>Outlines stay vector lines until you save the picture.</figcaption></figure>
+<h2 id="render-studio-s6">Scenes, panoramas and video</h2>
+<p>On the <strong>Output</strong> page, <strong>What to render</strong> offers the current view, the ticked scenes or an MP4 <strong>video</strong> in which the camera glides from scene to scene. It estimates the time first, and a cancelled video carries on where it was. Panoramas can be flat or 360°.</p><section class="fitxa"><h2>Install it</h2><div class="taula"><table><thead><tr><th>Extension</th><th>In IngeTrazo's manager</th><th>Early</th></tr></thead><tbody><tr><td>Render Studio</td><td>0.37.0</td><td><a href="https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip">0.38.0</a></td></tr></tbody></table></div><p><a href="../en/avancades.html">How to install them</a> · <a href="https://github.com/moominot/ingetrazo-render-studio">Code and issues on GitHub</a></p></section></div><aside class="lateral"><h2>On this page</h2><ul><li><a href="../en/render-studio.html#render-studio-s1">What you need</a></li><li><a href="../en/render-studio.html#render-studio-s2">Your first picture</a></li><li><a href="../en/render-studio.html#render-studio-s3">The panel</a></li><li><a href="../en/render-studio.html#render-studio-s4">Materials and lights</a></li><li><a href="../en/render-studio.html#render-studio-s5">Retouching a finished picture</a></li><li><a href="../en/render-studio.html#render-studio-s6">Scenes, panoramas and video</a></li></ul><div class="altres"><h2>Other manuals</h2><ul><li><a href="../en/biblioteca.html">Render Studio Library</a></li><li><a href="../en/tour-360.html">Render Studio 360 Tour</a></li><li><a href="../en/components.html">Dynamic components and .skp files</a></li><li><a href="../en/livepath.html">LivePath</a></li><li><a href="../en/cte.html">CTE Stairs and ramps</a></li><li><a href="../en/plant-studio.html">Plant Studio</a></li></ul></div></aside></article></div></main>
+<footer class="peu marge"><div class="dins"><p>An independent site by the author of the extensions. IngeTrazo is a project by ingelibre.</p><p>The extensions are GPL-3.0 or later. <a href="https://github.com/moominot/ingetrazo-cataleg">GitHub</a></p></div></footer><script src="../web.js"></script></body></html>

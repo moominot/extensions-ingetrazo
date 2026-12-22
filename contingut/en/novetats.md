@@ -1,0 +1,67 @@
+# News
+What changed in each extension, newest first.
+
+## December 2026
+
+### 22 December · Render Studio 0.38.0
+
+These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).
+
+**Better-lit exteriors with EEVEE.** The fast engine measures the light that bounces around the model. Shaded areas are no longer lit as if nothing stood in the way, and the preview follows the camera more smoothly.
+
+![Before and now with EEVEE](img/eevee.webp "The same view with EEVEE: before on the left, now on the right.")
+
+**People walking in videos.** The Library's walking people move straight ahead, the way they face.
+
+![Four people walking](img/caminants.mp4 "Four of the walking figures. Video made directly in Blender.")
+
+**Natural fabric.** A weave relief with threads at real size, for linen and cotton.
+
+![Velvet and natural fabric](img/teixits.webp "The same seat with the velvet preset and with the natural fabric one (labels in Catalan).")
+
+- **Lights:** each new light is an object in the drawing, which you can move, turn and copy with IngeTrazo's own tools.
+- **Blender files:** the material and light editors open `.blend` files.
+- **Materials:** replace one with another, see where one is used and merge copies.
+- **Favourite backgrounds:** a star keeps the backgrounds you want in every drawing.
+- **Depth of field:** the control tells you which f-number it matches.
+
+### 22 December · Render Studio Library 0.10.0
+
+- **People and animals:** 74 light figures, already posed.
+- **IKEA and BIMobject** appear on the Models page if you have their modules.
+- **360° photos** in JPG or PNG as backgrounds, from your own folders.
+- **What is in each folder:** you say so when you add it, and it only shows on the pages it belongs to.
+
+### 22 December · IKEA furniture 0.5.0 and BIM objects 0.3.0
+
+With Library 0.10.0, both appear in it as sources instead of having a tab of their own.
+
+### 22 December · LivePath 0.6.0
+
+You can type the length of the segment you are drawing. On slopes, a wall's profile stays vertical or square to the path.
+
+### 20 December · Render Studio Library 0.9.0
+
+A new **Lights** page, a redesigned window, a **File…** button that takes more formats, and named materials.
+
+![The new Library](img/biblioteca.webp "The Library's new window (interface in Catalan).")
+
+### 20 December · IKEA furniture 0.4.0 and BIM objects 0.2.0
+
+First version of the Library's two optional, unofficial modules. They are only in the early catalog.
+
+### 20 December · Render Studio 0.37.0
+
+A right-click menu in the material list: select everything that wears a material, paint, duplicate, save, delete and rename.
+
+### 18 December · Render Studio 0.36.1
+
+Everything works again with Blender 4.2 to 4.5, thanks to fixes by Marco Sumari.
+
+### 17 December · Render Studio 0.36.0
+
+**Video:** the camera glides from scene to scene and you get an MP4. It includes gentle ripples on water and a time estimate up front.
+
+### 17 December · Render Studio 360 Tour 0.5.0
+
+Cardboard menu at eye level, zoom by gaze and project information.

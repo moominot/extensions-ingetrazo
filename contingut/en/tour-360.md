@@ -1,0 +1,22 @@
+# Render Studio 360 Tour
+Mark viewpoints on the model and get a 360° virtual tour in a single HTML file, which opens in any browser, phones included.
+
+![Zones, points and labels in the panel](img/tour.webp "The tour's zones and points on the Pavilion model (interface in Catalan).")
+
+## What you need
+
+Render Studio and Blender 4.2 or later.
+
+## Your first tour
+
+1. **Create a zone** and, with it chosen, press **Add point** and click on the floor. Each point is a scene, with the eye at 1.6 m.
+2. **Light it.** With a point selected, **Preview** opens Render Studio's window from that spot. Each point can have a different sky.
+3. **Make the map.** Each zone's map button makes an isometric one, cut at eye level, or uses a scene of yours.
+4. **Add labels** with text, pictures and linked videos.
+5. Choose the title, theme and resolution (1024 to try it out, 2048 or 4096) and press **Generate**.
+
+Links between points are worked out from what can be seen from each spot. When you generate the tour again, only the points that changed are rendered.
+
+## On a phone and with a headset
+
+The tour has gyroscope, Cardboard and in-browser virtual reality modes. All three only work when the file is served over https, for example from GitHub Pages. In Cardboard mode everything is done by looking: points, labels and the menu.

@@ -1,0 +1,99 @@
+/* Colors del Pavelló: marbre verd, aigua, travertí clar i ònix vermell. */
+:root{color-scheme:light dark;
+ --fons:light-dark(#fff,#0d1614);--tinta:light-dark(#13211d,#e9f0ed);--suau:light-dark(#4d5e58,#a5b7b0);
+ --ratlla:light-dark(#d3dcd8,#2a3b36);--pla:light-dark(#e3eff0,#152522);--bassa:light-dark(#d3e8ea,#17302f);--marbre:#123c31;--aigua:#a9d6da;
+ --onix:light-dark(#a3321c,#ff9a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--fons);color:var(--tinta);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;max-width:100%;height:auto}
+a{color:var(--onix);text-underline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
+:focus-visible{outline:3px solid var(--onix);outline-offset:3px}
+.salta{position:absolute;left:-999px}.salta:focus{left:16px;top:16px;background:var(--fons);padding:12px;z-index:9}
+.marge{padding-inline:max(5vw,16px)}
+.dins{max-width:1240px;margin-inline:auto}
+
+.cap{display:flex;flex-wrap:wrap;align-items:center;gap:4px 28px;padding-block:14px}
+.cap a{color:inherit;text-decoration:none;padding-block:9px}.cap a:hover,.cap a[aria-current=page]{text-decoration:underline;text-decoration-thickness:2px}
+.cap .marca{font-weight:700;margin-right:auto}
+.cap nav,.llengues{display:flex;flex-wrap:wrap;gap:0 20px}
+.llengues{gap:0 14px;color:var(--suau)}
+
+.hero{position:relative}
+.hero .escena{aspect-ratio:16/9;max-height:74vh;width:100%;position:relative;overflow:hidden;background:var(--marbre)}
+.hero .escena img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s}
+.hero .escena img.on{opacity:1}
+.hero .escena{--tall:42%}.hero .escena .dibuix{opacity:1;clip-path:inset(0 calc(100% - var(--tall)) 0 0)}
+.linia{position:absolute;top:0;bottom:0;left:var(--tall);width:3px;margin-left:-1px;background:#fff}
+.linia::after{content:"";position:absolute;top:42%;left:50%;width:44px;height:44px;transform:translate(-50%,-50%);background:#fff linear-gradient(90deg,#123c31 0 0) center/2px 18px no-repeat;box-shadow:0 1px 6px #0006}
+.escena input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.linia:has(+input:focus-visible)::after{outline:3px solid var(--onix);outline-offset:3px}
+.sola .dibuix,.sola .linia,.sola input{display:none}
+.hero .sota{display:grid;grid-template-columns:minmax(0,560px) minmax(0,1fr);gap:0 40px;padding-right:max(5vw,16px)}
+.llosa{background:var(--marbre);color:#fff;margin-top:-150px;position:relative;padding:40px max(5vw,16px) 40px max(5vw,16px)}
+.llosa h1{font-size:clamp(34px,4.4vw,52px);line-height:1.04}
+.llosa p{margin:16px 0 24px;max-width:36em}
+.boto{display:inline-block;padding:11px 18px;background:var(--aigua);color:#0c2a22;text-decoration:none;font-weight:600;border:0;font-family:inherit;font-size:16px;cursor:pointer}
+.boto:hover{background:#fff}
+.llosa .segon{display:inline-block;color:#fff;padding:11px 0;margin-left:18px}
+.llums{padding-top:22px}
+.llums div{display:flex;flex-wrap:wrap;gap:8px}
+.llums button{font:inherit;font-size:16px;min-height:44px;padding:0 14px;background:var(--pla);color:var(--tinta);border:0;cursor:pointer}
+.llums button[aria-pressed=true]{background:var(--marbre);color:#fff}
+.llums p{color:var(--suau);font-size:15px;margin:12px 0 0}
+
+.banda{padding-block:clamp(48px,7vw,96px)}
+.banda h2{font-size:clamp(28px,3.4vw,40px)}
+/* Fileres desiguals, com els murs solts del Pavelló. */
+.llista{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:48px 28px}
+.llista li{grid-column:span 4}.llista li:nth-child(-n+4){grid-column:span 5}.llista li:nth-child(1),.llista li:nth-child(4){grid-column:span 7}
+.llista li:nth-child(-n+4) img{aspect-ratio:auto;height:clamp(220px,29vw,390px)}.llista li:nth-child(2) img,.llista li:nth-child(3) img{object-position:right top}
+.llista a{color:inherit;text-decoration:none;display:block}
+.llista img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:top;background:var(--pla)}
+.llista #x-plant-studio img{object-position:center}
+.llista h3{font-size:22px;margin-top:16px}.llista a:hover h3{text-decoration:underline}
+.llista p{margin:4px 0 0;color:var(--suau)}
+.nova .dins{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px 56px;align-items:center}
+.nova video{width:100%}
+.nova a,.abans a.mes{font-weight:600}
+.abans{background:var(--bassa)}.abans p{max-width:40em}
+.adreca{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px;align-items:stretch}
+.adreca code{flex:1 1 320px;background:light-dark(#fff,#0b1311);color:var(--tinta);padding:11px 14px;font-size:15px;overflow-wrap:anywhere}
+.doc .adreca code{background:var(--pla)}
+
+.doc{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:0 64px;padding-block:clamp(28px,4vw,56px) 88px}
+.doc header{grid-column:1/-1;margin-bottom:12px}
+.doc h1{font-size:clamp(34px,4.6vw,52px)}
+.doc header p{font-size:20px;line-height:1.5;max-width:40em;color:var(--suau);margin:16px 0 0}
+.cos>*{max-width:42em}.cos>figure,.cos>.tira,.cos>.taula{max-width:none}
+.cos h2{font-size:28px;margin:56px 0 12px}.cos h3{font-size:21px;margin:36px 0 8px}
+.cos p,.cos ul,.cos ol{margin:0 0 16px}.cos li{margin-bottom:8px}.cos ul,.cos ol{padding-left:1.3em}
+.cos code{background:var(--pla);padding:1px 5px;font-size:.92em}
+figure{margin:28px 0}figure img,figure video{width:100%;background:var(--pla)}
+figure.petita img{width:auto;max-height:520px}
+figcaption{font-size:15px;color:var(--suau);margin-top:8px}
+.tira{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-block:28px}.tira figure{margin:0}
+.tira.dos{grid-template-columns:repeat(2,minmax(0,320px))}
+.nou{display:inline-block;background:#f3d9d2;color:#6e1d0d;padding:0 8px;font-size:15px;font-weight:600}
+.lateral{align-self:start;position:sticky;top:24px;font-size:16px}
+.lateral h2{font-size:16px;margin:0 0 6px}.lateral ul{list-style:none;margin:0 0 28px;padding:0}
+.lateral li a{display:block;padding:5px 0;color:var(--suau);text-decoration:none}.lateral li a:hover{color:var(--tinta);text-decoration:underline}
+.fitxa{background:var(--bassa);padding:24px 26px;margin-top:64px;max-width:none!important}
+.fitxa h2{margin:0 0 8px;font-size:24px}.fitxa p{margin:14px 0 0}
+table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:600}
+td,th{padding:10px 16px 10px 0;border-bottom:1px solid var(--ratlla);vertical-align:top}
+.fitxa td,.fitxa th{border-color:light-dark(#a9c9cc,#37585a)}
+.taula{margin:0 0 24px}
+.peu{background:var(--pla);padding-block:32px;font-size:16px}.peu p{margin:0 0 6px;color:var(--suau)}
+.esborrany{background:#6e1d0d;color:#fff;text-align:center;font-size:15px;padding:6px 16px}
+@media(max-width:900px){
+ .hero .sota{grid-template-columns:minmax(0,1fr);padding-right:0}.llosa{margin-top:0}.llums{padding:18px max(5vw,16px) 0}
+ .llista li:nth-child(n){grid-column:span 6}
+ .nova .dins,.doc{grid-template-columns:minmax(0,1fr)}
+ .doc header{order:-2}.lateral{position:static;order:-1;margin:18px 0 8px}.lateral .altres{display:none}.lateral ul{margin-bottom:8px}}
+@media(max-width:560px){.llista li:nth-child(n){grid-column:1/-1}.llista{gap:32px}
+ .hero .escena{aspect-ratio:4/3}.tira{grid-template-columns:minmax(0,1fr)}.tira.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .llosa .segon{margin-left:0;display:block}body{font-size:16px}td,th{padding-right:10px;font-size:15px}}
+@media(prefers-reduced-motion:reduce){.hero .escena img{transition:none}}

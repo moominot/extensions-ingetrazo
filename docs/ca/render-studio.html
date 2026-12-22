@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ca"><head><meta charset="utf-8"><title>Render Studio · Extensions per a IngeTrazo</title><link rel="alternate" hreflang="ca" href="../ca/render-studio.html"><link rel="alternate" hreflang="es" href="../es/render-studio.html"><link rel="alternate" hreflang="en" href="../en/render-studio.html"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Renders fotogràfics des d&#x27;IngeTrazo: tries una llum i un estil, et mous per una vista prèvia en viu i fas la captura. Després la pots retocar sense tornar a renderitzar."><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" href="../estil.css"></head><body><a class="salta" href="#main">Salta al contingut</a><header class="marge"><div class="dins cap"><a class="marca" href="../ca/index.html">Extensions per a IngeTrazo</a><nav><a href="../ca/index.html#extensions">Extensions</a><a href="../ca/novetats.html">Novetats</a><a href="../ca/avancades.html">Versions avançades</a></nav><div class="llengues" role="group" aria-label="Llengua"><a href="../ca/render-studio.html" lang="ca" hreflang="ca" aria-current=page>Català</a><a href="../es/render-studio.html" lang="es" hreflang="es">Castellano</a><a href="../en/render-studio.html" lang="en" hreflang="en">English</a></div></div></header>
+<main id=main><div class="marge"><article class="doc dins"><header><h1>Render Studio</h1><p>Renders fotogràfics des d'IngeTrazo: tries una llum i un estil, et mous per una vista prèvia en viu i fas la captura. Després la pots retocar sense tornar a renderitzar.</p></header><div class="cos"><figure><img src="../img/render-studio.webp" alt="El tauler de Render Studio dins d'IngeTrazo" loading="lazy"><figcaption>El tauler, amb els vuit predefinits. Model: Pavelló de Barcelona.</figcaption></figure>
+<h2 id="render-studio-s1">Què necessites</h2>
+<ul>
+<li><strong>IngeTrazo 0.6.5 o posterior</strong> ja porta Render Studio. Per tenir-ne una versió més nova, instal·la-la des del gestor d'extensions.</li>
+<li><strong>Blender 4.2 o posterior.</strong> Si IngeTrazo no el troba, el tauler ho diu a dalt i t'ajuda a triar-lo o a baixar-lo.</li>
+</ul>
+<h2 id="render-studio-s2">La primera imatge</h2>
+<ol>
+<li>Obre el tauler des del menú <strong>Extensions</strong>.</li>
+<li>A la pestanya <strong>Principal</strong>, tria una llum: Sol, Núvol, Hora daurada, Nit o Interior. També pots partir d'un predefinit.</li>
+<li>Prem <strong>Vista prèvia</strong> i mou la càmera com a la vista 3D.</li>
+<li>Quan t'agradi, prem <strong>Captura</strong>.</li>
+</ol>
+<figure><img src="../img/vista-previa.webp" alt="La finestra de vista prèvia" loading="lazy"><figcaption>La vista prèvia manté el Blender obert i segueix el que fas al dibuix.</figcaption></figure>
+<p>Dos interruptors decideixen què segueix la vista prèvia: <strong>Segueix la càmera</strong> i <strong>Segueix els canvis</strong>. Si els apagues, <strong>Actualitza</strong> porta els canvis un sol cop.</p>
+<h2 id="render-studio-s3">El tauler</h2>
+<ul>
+<li><strong>Principal:</strong> predefinits, llum, càmera i qualitat.</li>
+<li><strong>Estil:</strong> superfície, contorns i acabat. Es combinen: maqueta blanca amb contorns, esbós sobre paper, aquarel·la, raig X.</li>
+<li><strong>Entorn:</strong> sol i cel, ombres, fons, terra, horitzó i boira.</li>
+<li><strong>Secció:</strong> els plans de tall del dibuix, amb la tapa i el contorn del tall.</li>
+<li><strong>Sortida:</strong> projecció, mida, format, capes de post-processat i què es renderitza.</li>
+</ul>
+<p>El <strong>mode expert</strong> afegeix una pestanya amb tots els ajustos i un cercador. L'ull de cada ajust decideix si també surt a la seva pestanya.</p>
+<div class="tira">
+<figure><img src="../img/estil-maqueta.webp" alt="Maqueta blanca" loading="lazy"><figcaption>Maqueta blanca</figcaption></figure>
+<figure><img src="../img/estil-esbos.webp" alt="Esbós" loading="lazy"><figcaption>Esbós</figcaption></figure>
+<figure><img src="../img/estil-analisi.webp" alt="Anàlisi de llum" loading="lazy"><figcaption>Anàlisi de llum, en lux</figcaption></figure>
+</div>
+<h2 id="render-studio-s4">Materials i llums</h2>
+<p><strong>Materials</strong> obre els materials del model amb els seus ajustos de render: tipus, color, relleu, reflex i transparència. Si baixes un joc de textures (de Poly Haven o ambientCG, per exemple), Render Studio troba els mapes i els fa servir tot sol.</p>
+<p><strong>Llums</strong> en té de quatre menes: puntual, focus, àrea i sol. N'hi ha de preparades, des d'una espelma fins a un fanal de carrer. Es col·loquen amb un clic a la vista 3D i, des de la 0.38.0, són objectes del dibuix: les pots moure, girar i copiar.</p>
+<figure><img src="../img/editor-materials.webp" alt="L'editor de materials" loading="lazy"><figcaption>L'editor de materials amb la trama de teixit.</figcaption></figure>
+<h2 id="render-studio-s5">Retocar la imatge acabada</h2>
+<p>Quan acaba la captura, la mateixa finestra permet canviar l'exposició, el contrast, la saturació, la calidesa i els contorns a l'instant. Si a <strong>Sortida</strong> marques les <strong>capes de post-processat</strong>, hi ha tres targetes més:</p>
+<ul>
+<li><strong>Distància:</strong> boira, desenfocament i un cel nou.</li>
+<li><strong>Material:</strong> clica un material a la imatge i canvia'n el color.</li>
+<li><strong>Llum:</strong> puja o baixa la llum directa, la rebotada i els reflexos.</li>
+</ul>
+<p>També pot desar un PSD de 16 bits amb les capes. S'ha provat amb el GIMP 3.2, però no amb el Krita ni amb el Photoshop.</p>
+<figure><img src="../img/retoc.webp" alt="Retoc d'una imatge acabada" loading="lazy"><figcaption>Els contorns són línies vectorials fins que deses la imatge.</figcaption></figure>
+<h2 id="render-studio-s6">Escenes, panoràmiques i vídeo</h2>
+<p>A <strong>Sortida</strong>, a <strong>Què renderitzar</strong>, tries la vista actual, les escenes marcades o un <strong>vídeo</strong> MP4 en què la càmera va d'una escena a l'altra. Primer calcula quant trigarà, i un vídeo cancel·lat continua on era. Les panoràmiques poden ser planes o de 360°.</p><section class="fitxa"><h2>Instal·la-la</h2><div class="taula"><table><thead><tr><th>Extensió</th><th>Al gestor d'IngeTrazo</th><th>Avançada</th></tr></thead><tbody><tr><td>Render Studio</td><td>0.37.0</td><td><a href="https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip">0.38.0</a></td></tr></tbody></table></div><p><a href="../ca/avancades.html">Com s'instal·len</a> · <a href="https://github.com/moominot/ingetrazo-render-studio">Codi i errors a GitHub</a></p></section></div><aside class="lateral"><h2>En aquesta pàgina</h2><ul><li><a href="../ca/render-studio.html#render-studio-s1">Què necessites</a></li><li><a href="../ca/render-studio.html#render-studio-s2">La primera imatge</a></li><li><a href="../ca/render-studio.html#render-studio-s3">El tauler</a></li><li><a href="../ca/render-studio.html#render-studio-s4">Materials i llums</a></li><li><a href="../ca/render-studio.html#render-studio-s5">Retocar la imatge acabada</a></li><li><a href="../ca/render-studio.html#render-studio-s6">Escenes, panoràmiques i vídeo</a></li></ul><div class="altres"><h2>Altres manuals</h2><ul><li><a href="../ca/biblioteca.html">Biblioteca de Render Studio</a></li><li><a href="../ca/tour-360.html">Render Studio 360 Tour</a></li><li><a href="../ca/components.html">Components dinàmics i fitxers .skp</a></li><li><a href="../ca/livepath.html">LivePath</a></li><li><a href="../ca/cte.html">CTE Escales i rampes</a></li><li><a href="../ca/plant-studio.html">Plant Studio</a></li></ul></div></aside></article></div></main>
+<footer class="peu marge"><div class="dins"><p>Web independent, feta per l'autor de les extensions. IngeTrazo és un projecte d'ingelibre.</p><p>Les extensions són GPL-3.0 o posterior. <a href="https://github.com/moominot/ingetrazo-cataleg">GitHub</a></p></div></footer><script src="../web.js"></script></body></html>

@@ -1,0 +1,16 @@
+[
+ {"slug": "render-studio", "img": "llum-interior", "ids": ["render_studio"], "repo": "ingetrazo-render-studio",
+  "frase": {"ca": "Tria una llum, mira-ho en viu i fes la captura.", "es": "Elige una luz, míralo en vivo y haz la captura.", "en": "Pick a light, see it live and render."}},
+ {"slug": "biblioteca", "img": "biblioteca-programa", "ids": ["asset_manager", "ikea_models", "bim_finder"], "repo": "ingetrazo-skp-dc-import",
+  "frase": {"ca": "Models, materials, fons i llums a mà.", "es": "Modelos, materiales, fondos y luces a mano.", "en": "Models, materials, backgrounds and lights at hand."}},
+ {"slug": "tour-360", "img": "tour", "ids": ["visita_virtual"], "repo": "ingetrazo-render-studio-tour",
+  "frase": {"ca": "Una visita virtual del projecte en un sol fitxer.", "es": "Una visita virtual del proyecto en un solo archivo.", "en": "A virtual tour of the project in a single file."}},
+ {"slug": "components", "img": "components", "ids": ["dc_tools", "skp_dc_import"], "repo": "ingetrazo-skp-dc-import",
+  "frase": {"ca": "Els components de SketchUp, vius a IngeTrazo.", "es": "Los componentes de SketchUp, vivos en IngeTrazo.", "en": "SketchUp's components, alive in IngeTrazo."}},
+ {"slug": "livepath", "img": "livepath", "ids": ["livepath"], "repo": "ingetrazo-livepath",
+  "frase": {"ca": "Murs i baranes mentre dibuixes el recorregut.", "es": "Muros y barandillas mientras dibujas el recorrido.", "en": "Walls and railings as you draw the path."}},
+ {"slug": "cte", "img": "escales", "ids": ["cte_stairs"], "repo": "ingetrazo-cte",
+  "frase": {"ca": "De la planta a l'escala, amb el DB SUA 1 al costat.", "es": "De la planta a la escalera, con el DB SUA 1 al lado.", "en": "From plan to stair, with the Spanish code beside it."}},
+ {"slug": "plant-studio", "img": "plantes", "ids": ["plant_studio"], "repo": "ingetrazo-plant-studio",
+  "frase": {"ca": "Jardins que no fan anar lent el model.", "es": "Jardines que no ralentizan el modelo.", "en": "Gardens that do not slow the model down."}}
+]

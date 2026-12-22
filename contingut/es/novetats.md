@@ -1,0 +1,67 @@
+# Novedades
+Qué ha cambiado en cada extensión, con lo más reciente arriba.
+
+## Diciembre de 2026
+
+### 22 de diciembre · Render Studio 0.38.0
+
+Estas son las novedades más visibles. La lista completa, en inglés, está en [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).
+
+**Exteriores mejor iluminados con EEVEE.** El motor rápido mide la luz que rebota alrededor del modelo. Lo que queda en sombra ya no sale iluminado como si no hubiera nada delante, y la vista previa sigue la cámara con más fluidez.
+
+![Antes y ahora con EEVEE](img/eevee.webp "La misma vista con EEVEE: a la izquierda, antes; a la derecha, ahora.")
+
+**Gente que camina en los vídeos.** Las personas de la Biblioteca que caminan avanzan en línea recta, hacia donde miran.
+
+![Cuatro personas caminando](img/caminants.mp4 "Cuatro de las figuras que caminan. Vídeo hecho directamente con Blender.")
+
+**Tejido natural.** Un relieve de trama con los hilos a tamaño real, para lino y algodón.
+
+![Terciopelo y tejido natural](img/teixits.webp "El mismo asiento con el preajuste de terciopelo y con el de tejido natural.")
+
+- **Luces:** cada luz nueva es un objeto del dibujo, que puedes mover, girar y copiar con las herramientas de IngeTrazo.
+- **Archivos de Blender:** los editores de materiales y de luces abren archivos `.blend`.
+- **Materiales:** sustituir uno por otro, ver dónde se usa y fusionar copias.
+- **Fondos favoritos:** una estrella guarda los fondos que quieres tener en todos los dibujos.
+- **Profundidad de campo:** el control dice qué número f le corresponde.
+
+### 22 de diciembre · Biblioteca de Render Studio 0.10.0
+
+- **Personas y animales:** 74 figuras ligeras, ya con su postura.
+- **IKEA y BIMobject** salen dentro de la pestaña Modelos, si tienes sus módulos.
+- **Fotos de 360°** en JPG o PNG como fondo, desde tus carpetas.
+- **Qué hay en cada carpeta:** lo dices al añadirla, y solo sale en las pestañas que le tocan.
+
+### 22 de diciembre · Muebles de IKEA 0.5.0 y Objetos BIM 0.3.0
+
+Con la Biblioteca 0.10.0, los dos salen en ella como fuentes en lugar de tener pestaña propia.
+
+### 22 de diciembre · LivePath 0.6.0
+
+Puedes escribir la longitud del tramo que dibujas. En pendientes, el perfil del muro se mantiene vertical o perpendicular al trazo.
+
+### 20 de diciembre · Biblioteca de Render Studio 0.9.0
+
+Pestaña nueva de **Luces**, ventana renovada, botón **Archivo…** con más formatos y materiales con nombre.
+
+![La Biblioteca nueva](img/biblioteca.webp "La ventana nueva de la Biblioteca (interfaz en catalán).")
+
+### 20 de diciembre · Muebles de IKEA 0.4.0 y Objetos BIM 0.2.0
+
+Primera versión de los dos módulos opcionales y no oficiales de la Biblioteca. Solo están en el catálogo avanzado.
+
+### 20 de diciembre · Render Studio 0.37.0
+
+Menú del botón derecho en la lista de materiales: seleccionar todo lo que lleva un material, pintar, duplicar, guardar, eliminar y cambiar el nombre.
+
+### 18 de diciembre · Render Studio 0.36.1
+
+Vuelve a funcionar todo con Blender 4.2 a 4.5, gracias a las correcciones de Marco Sumari.
+
+### 17 de diciembre · Render Studio 0.36.0
+
+**Vídeo:** la cámara va de una escena a otra y sale un MP4. Incluye ondas suaves en el agua y un cálculo previo del tiempo.
+
+### 17 de diciembre · Render Studio 360 Tour 0.5.0
+
+Menú de Cardboard a la altura de los ojos, zoom con la mirada e información del proyecto.

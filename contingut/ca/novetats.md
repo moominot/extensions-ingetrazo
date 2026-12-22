@@ -1,0 +1,67 @@
+# Novetats
+Què ha canviat a cada extensió, amb la més recent a dalt.
+
+## Desembre de 2026
+
+### 22 de desembre · Render Studio 0.38.0
+
+Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).
+
+**Exteriors més ben il·luminats amb EEVEE.** El motor ràpid mesura la llum que rebota al voltant del model. El que queda a l'ombra ja no surt il·luminat com si no hi hagués res al davant, i la vista prèvia segueix la càmera amb més fluïdesa.
+
+![Abans i ara amb EEVEE](img/eevee.webp "La mateixa vista amb EEVEE: a l'esquerra, abans; a la dreta, ara.")
+
+**Gent que camina als vídeos.** Les persones de la Biblioteca que caminen avancen en línia recta, cap on miren.
+
+![Quatre persones caminant](img/caminants.mp4 "Quatre de les figures que caminen. Vídeo fet directament amb el Blender.")
+
+**Teixit natural.** Un relleu de trama amb els fils a mida real, per a lli i cotó.
+
+![Vellut i teixit natural](img/teixits.webp "El mateix seient amb el preset de vellut i amb el de teixit natural.")
+
+- **Llums:** cada llum nova és un objecte del dibuix, que pots moure, girar i copiar amb les eines d'IngeTrazo.
+- **Fitxers de Blender:** els editors de materials i de llums obren fitxers `.blend`.
+- **Materials:** substituir-ne un per un altre, veure on es fa servir i fusionar còpies.
+- **Fons preferits:** una estrella desa els fons que vols tenir a tots els dibuixos.
+- **Profunditat de camp:** el control diu quin número f li correspon.
+
+### 22 de desembre · Biblioteca de Render Studio 0.10.0
+
+- **Persones i animals:** 74 figures lleugeres, ja amb la postura feta.
+- **IKEA i BIMobject** surten dins la pestanya Models, si tens els seus mòduls.
+- **Fotos de 360°** en JPG o PNG com a fons, des de les teves carpetes.
+- **Què hi ha a cada carpeta:** ho dius en afegir-la, i només surt a les pestanyes que toca.
+
+### 22 de desembre · Mobles d'IKEA 0.5.0 i Objectes BIM 0.3.0
+
+Amb la Biblioteca 0.10.0, tots dos hi surten com a fonts en lloc de tenir pestanya pròpia.
+
+### 22 de desembre · LivePath 0.6.0
+
+Pots escriure la longitud del tram que dibuixes. En pendents, el perfil del mur es manté vertical o perpendicular al traç.
+
+### 20 de desembre · Biblioteca de Render Studio 0.9.0
+
+Pestanya nova de **Llums**, finestra renovada, botó **Fitxer…** amb més formats i materials amb nom.
+
+![La Biblioteca nova](img/biblioteca.webp "La finestra nova de la Biblioteca.")
+
+### 20 de desembre · Mobles d'IKEA 0.4.0 i Objectes BIM 0.2.0
+
+Primera versió dels dos mòduls opcionals i no oficials de la Biblioteca. Només són al catàleg avançat.
+
+### 20 de desembre · Render Studio 0.37.0
+
+Menú del botó dret a la llista de materials: seleccionar tot el que porta un material, pintar, duplicar, desar, eliminar i canviar el nom.
+
+### 18 de desembre · Render Studio 0.36.1
+
+Torna a funcionar tot amb el Blender 4.2 a 4.5, gràcies a les correccions de Marco Sumari.
+
+### 17 de desembre · Render Studio 0.36.0
+
+**Vídeo:** la càmera va d'una escena a l'altra i en surt un MP4. Inclou ones suaus a l'aigua i un càlcul previ del temps.
+
+### 17 de desembre · Render Studio 360 Tour 0.5.0
+
+Menú de Cardboard a l'altura dels ulls, zoom amb la mirada i informació del projecte.

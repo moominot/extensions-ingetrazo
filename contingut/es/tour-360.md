@@ -1,0 +1,22 @@
+# Render Studio 360 Tour
+Marca puntos de vista en el modelo y obtén una visita virtual de 360° en un solo archivo HTML, que se abre en cualquier navegador, también en el móvil.
+
+![Zonas, puntos y etiquetas en el panel](img/tour.webp "Las zonas y los puntos de la visita, sobre el modelo del Pabellón (interfaz en catalán).")
+
+## Qué necesitas
+
+Render Studio y Blender 4.2 o posterior.
+
+## La primera visita
+
+1. **Crea una zona** y, con la zona elegida, pulsa **Añadir punto** y haz clic en el suelo. Cada punto es una escena, con el ojo a 1,6 m.
+2. **Ponle la luz.** Con un punto seleccionado, **Vista previa** abre la ventana de Render Studio desde ese lugar. Cada punto puede tener un cielo distinto.
+3. **Haz el mapa.** El botón de mapa de cada zona crea uno isométrico, cortado a la altura de los ojos, o usa una escena tuya.
+4. **Añade etiquetas** con texto, imágenes y vídeos enlazados.
+5. Elige el título, el tema y la resolución (1024 para probar, 2048 o 4096) y pulsa **Generar**.
+
+Los enlaces entre puntos se calculan solos según lo que se ve desde cada lugar. Si vuelves a generar la visita, solo se rehacen los puntos que han cambiado.
+
+## En el móvil y con gafas
+
+La visita tiene giroscopio, modo Cardboard y realidad virtual en el navegador. Los tres solo funcionan si el archivo se sirve por https, por ejemplo con GitHub Pages. En modo Cardboard, todo se hace mirando: los puntos, las etiquetas y el menú.

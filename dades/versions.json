@@ -1,0 +1,52 @@
+{
+ "asset_manager": {
+  "avancada": "0.10.0",
+  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.10.0/asset_manager-0.10.0.zip",
+  "oficial": "0.8.1"
+ },
+ "bim_finder": {
+  "avancada": "0.3.0",
+  "zip": "https://github.com/moominot/ingetrazo-bim-finder/releases/download/v0.3.0/bim_finder-0.3.0.zip",
+  "oficial": null
+ },
+ "cte_stairs": {
+  "avancada": "0.3.1",
+  "zip": "https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/paquets/cte_stairs-0.3.1.zip",
+  "oficial": null
+ },
+ "dc_tools": {
+  "avancada": "0.3.9",
+  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/dc_tools-v0.3.9/dc_tools-0.3.9.zip",
+  "oficial": "0.3.9"
+ },
+ "ikea_models": {
+  "avancada": "0.5.0",
+  "zip": "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.5.0/ikea_models-0.5.0.zip",
+  "oficial": null
+ },
+ "livepath": {
+  "avancada": "0.6.0",
+  "zip": "https://github.com/moominot/ingetrazo-livepath/releases/download/v0.6.0/livepath-0.6.0.zip",
+  "oficial": null
+ },
+ "plant_studio": {
+  "avancada": "0.3.0",
+  "zip": "https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/paquets/plant_studio-0.3.0.zip",
+  "oficial": null
+ },
+ "render_studio": {
+  "avancada": "0.38.0",
+  "zip": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip",
+  "oficial": "0.37.0"
+ },
+ "skp_dc_import": {
+  "avancada": "0.9.0",
+  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.9.0/skp_dc_import-0.9.0.zip",
+  "oficial": "0.9.0"
+ },
+ "visita_virtual": {
+  "avancada": "0.5.0",
+  "zip": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.5.0/render_studio_360_tour-0.5.0.zip",
+  "oficial": "0.5.0"
+ }
+}
