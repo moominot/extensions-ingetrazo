@@ -1,4 +1,5 @@
 """Llegeix els dos catàlegs i n'escriu les versions a dades/versions.json.
+Les extensions retirades són a dades/retirades.json, que s'escriu a mà.
 
     uv run --no-project python eines/versions.py
 """

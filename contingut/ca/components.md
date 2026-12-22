@@ -1,12 +1,15 @@
 # Components dinàmics i fitxers .skp
-IngeTrazo ja ho fa sol des de la versió 0.6.6. Aquestes dues extensions es mantenen per a qui treballa amb una versió anterior.
+IngeTrazo ja ho fa sol des de la versió 0.6.6. Per això hem retirat aquestes dues extensions del nostre catàleg, i en deixem els ZIP per a qui treballa amb una versió anterior.
 
 ![Opcions d'una finestra dinàmica](img/components.webp "Una finestra amb les seves opcions: fulles, tipus, mides, materials. Captura feta amb l'extensió.")
 
 ## Quan calen
 
 - **Amb IngeTrazo 0.6.6 o posterior**, no les instal·lis: el programa obre, canvia, crea i exporta components dinàmics.
-- **Amb una versió anterior**, encara et serveixen. La taula diu què hi falta.
+- **Amb una versió anterior**, encara et serveixen. Baixa'n el ZIP al final de la pàgina i instal·la'l a mà. La taula diu què falta a cada versió.
+- **Si ja les tens**, continuen funcionant. Quan passis a la 0.6.6, les pots desinstal·lar des del gestor.
+
+Al catàleg oficial encara hi poden sortir fins que se n'accepti la retirada. No tindran versions noves.
 
 | Què fa | Extensió | Al programa des de |
 |---|---|---|

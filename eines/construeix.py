@@ -18,7 +18,7 @@ def dades(nom):
     return json.loads((ARREL / "dades" / nom).read_text(encoding="utf8"))
 
 
-T, EXT, NOMS, VER = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions"))
+T, EXT, NOMS, VER, RET = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions", "retirades"))
 SLUGS = [e["slug"] for e in EXT]
 PAGINES = ["index", "novetats", "avancades"] + SLUGS
 esc = html.escape
@@ -32,6 +32,10 @@ def adreca(t):
 def taula(ll, ids):
     t = T[ll]
     files = ""
+    if all(i in RET for i in ids):      # retirades del catàleg: només el ZIP
+        caps = f'<th>{t["taula"][0]}</th><th>ZIP</th>'
+        files = "".join(f'<tr><td>{NOMS[i][ll]}</td><td><a href="{esc(RET[i]["zip"])}">{RET[i]["versio"]}</a></td></tr>' for i in ids)
+        return f'<div class="taula"><table><thead><tr>{caps}</tr></thead><tbody>{files}</tbody></table></div>'
     for i in ids:
         v = VER[i]
         nova = v["oficial"] != v["avancada"]
@@ -60,7 +64,7 @@ def cos(ll, slug):
     h = markdown.markdown(resta, extensions=["tables", "md_in_html"])
     h = re.sub(r"<p>\s*<img ([^>]*?)/?>\s*</p>", figura, h)
     h = h.replace("{nou}", f'<span class="nou">{T[ll]["nou"]}</span>')
-    h = h.replace("<p>{versions}</p>", taula(ll, [i for e in EXT for i in e["ids"]]))
+    h = h.replace("<p>{versions}</p>", taula(ll, [i for e in EXT for i in e["ids"] if i not in RET]))
     h = h.replace("<p>{cataleg}</p>", adreca(T[ll]))
     h = re.sub(r"(?<!taula\">)<table>\n(.*?)</table>", r'<div class="taula"><table>\1</table></div>', h, flags=re.S)
     # Una llista tallada per l'adreça continua numerant on era.
@@ -94,7 +98,7 @@ def principal(ll, slug, url):
     nom, entrada, h, seccions = cos(ll, slug)
     e = next((e for e in EXT if e["slug"] == slug), None)
     if e:
-        h += (f'<section class="fitxa"><h2>{t["installa"]}</h2>{taula(ll, e["ids"])}<p><a href="{url(ll, "avancades")}">{t["av_link"]}</a> · '
+        h += (f'<section class="fitxa"><h2>{t["retirada" if e["ids"][0] in RET else "installa"]}</h2>{taula(ll, e["ids"])}<p><a href="{url(ll, "avancades", "avancades-s2") if e["ids"][0] in RET else url(ll, "avancades")}">{t["av_link"]}</a> · '
               f'<a href="{GH}{e["repo"]}">{t["codi"]}</a></p></section>')
     idx = "".join(f'<li><a href="{url(ll, slug, slug + "-" + i)}">{s}</a></li>' for i, s in seccions)
     altres = "".join(f'<li><a href="{url(ll, s)}">{cos(ll, s)[0]}</a></li>' for s in SLUGS if s != slug) if e else ""

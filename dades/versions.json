@@ -14,11 +14,6 @@
   "zip": "https://raw.githubusercontent.com/moominot/ingetrazo-cataleg/main/paquets/cte_stairs-0.3.1.zip",
   "oficial": null
  },
- "dc_tools": {
-  "avancada": "0.3.9",
-  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/dc_tools-v0.3.9/dc_tools-0.3.9.zip",
-  "oficial": "0.3.9"
- },
  "ikea_models": {
   "avancada": "0.5.0",
   "zip": "https://github.com/moominot/ingetrazo-ikea/releases/download/v0.5.0/ikea_models-0.5.0.zip",
@@ -38,11 +33,6 @@
   "avancada": "0.38.0",
   "zip": "https://github.com/moominot/ingetrazo-render-studio/releases/download/v0.38.0/render_studio-0.38.0.zip",
   "oficial": "0.37.0"
- },
- "skp_dc_import": {
-  "avancada": "0.9.0",
-  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.9.0/skp_dc_import-0.9.0.zip",
-  "oficial": "0.9.0"
  },
  "visita_virtual": {
   "avancada": "0.5.0",

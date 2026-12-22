@@ -1,0 +1,10 @@
+{
+ "dc_tools": {
+  "versio": "0.3.9",
+  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/dc_tools-v0.3.9/dc_tools-0.3.9.zip"
+ },
+ "skp_dc_import": {
+  "versio": "0.9.0",
+  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/skp_dc_import-v0.9.0/skp_dc_import-0.9.0.zip"
+ }
+}

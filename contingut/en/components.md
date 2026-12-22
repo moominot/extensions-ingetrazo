@@ -1,12 +1,15 @@
 # Dynamic components and .skp files
-IngeTrazo does this by itself since version 0.6.6. These two extensions are kept for anyone working with an earlier version.
+IngeTrazo does this by itself since version 0.6.6. We have therefore withdrawn these two extensions from our catalog, and keep the ZIPs for anyone working with an earlier version.
 
 ![Options of a dynamic window](img/components.webp "A window with its options: leaves, type, sizes, materials. Captured with the extension, in Catalan.")
 
 ## When you need them
 
 - **With IngeTrazo 0.6.6 or later**, do not install them: the program opens, changes, creates and exports dynamic components.
-- **With an earlier version**, they are still useful. The table shows what it lacks.
+- **With an earlier version**, they are still useful. Download the ZIP at the end of the page and install it by hand. The table shows what each version lacks.
+- **If you already have them**, they keep working. Once you move to 0.6.6, you can uninstall them from the manager.
+
+They may still appear in the official catalog until their withdrawal is accepted. There will be no new versions.
 
 | What it does | Extension | In the program since |
 |---|---|---|
