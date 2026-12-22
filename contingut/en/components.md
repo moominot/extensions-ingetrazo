@@ -1,40 +1,44 @@
 # Dynamic components and .skp files
-Two extensions to keep using SketchUp's dynamic components in IngeTrazo: open them, change their options, make new ones and export them back.
+IngeTrazo does this by itself since version 0.6.6. These two extensions are kept for anyone working with an earlier version.
 
-![Options of a dynamic window](img/components.webp "A window with its options: leaves, type, sizes, materials (in Catalan).")
+![Options of a dynamic window](img/components.webp "A window with its options: leaves, type, sizes, materials. Captured with the extension, in Catalan.")
 
-## The two extensions
+## When you need them
 
-- **Parametric components from .skp** opens and saves .skp files keeping the components and each part's data. It also brings in scenes and Enscape lights.
-- **Dynamic components: options and formulas** changes options and makes new components. It needs no .skp file.
+- **With IngeTrazo 0.6.6 or later**, do not install them: the program opens, changes, creates and exports dynamic components.
+- **With an earlier version**, they are still useful. The table shows what it lacks.
 
-Each installs separately and works on its own.
+| What it does | Extension | In the program since |
+|---|---|---|
+| Changing options, attributes and formulas | Dynamic components | 0.6.4 |
+| Cut plane of windows and doors | Dynamic components | 0.6.5 |
+| Scaling that redraws the component | Dynamic components | 0.6.6 |
+| Opening a .skp keeping its parts and data | Parametric components | 0.6.5 |
+| Enscape lights and objects | Parametric components | 0.6.5 |
+| Exporting a .skp with its dynamic components | Parametric components | 0.6.6 |
 
-## Opening and exporting a .skp
+The program's formula engine and panels grew out of these extensions. The data is stored the same way, and the program reads the models you made with them.
 
-1. In the **Extensions** menu, choose **Import .skp keeping components…**.
-2. Work on it as you like.
-3. To go back to SketchUp, choose **Export .skp with dynamic components…**. The file is in the 2017 format, which every later version opens.
+## How to do it in the program
 
-## Changing a component
+1. **Open a .skp:** import it like any other file. Dynamic components arrive with their options and formulas.
+2. **Change a component:** select it and go to **Component options**, in the **Properties** panel.
+3. **Make a new one:** in the same place, press **Attributes…**
+4. **Go back to SketchUp:** export it with **SKP 2017 (.skp)…**
 
-1. Select it and open **Component Options**.
-2. Change the values and apply them. It is redrawn: copies, hidden parts, sizes, rotations and materials.
+The program also does things the extensions do not: click actions (`onClick`) with animation, and windows and doors in a .skp that open their hole on import.
 
-You can also use the **Scale** tool: only the handles the component allows are shown, and when you finish it is redrawn instead of stretched.
+## What only the extensions have
 
-## Making a new one
+The help behind the **?** button, which explains every attribute and function with an example, and access from their own toolbar and the right-click menu.
 
-1. Select a group and open **Component Attributes**.
-2. Add an attribute, and the component becomes dynamic.
-3. Type a value or a formula starting with `=`, and decide what its users will see.
+## If you have an earlier version
 
-The **?** button explains every attribute and function with an example.
+- **Opening and exporting:** in the **Extensions** menu, choose **Import .skp keeping components…** or **Export .skp with dynamic components…** The file is in the 2017 format.
+- **Changing a component:** select it, open **Component Options**, change the values and apply them.
+- **Making a new one:** select a group, open **Component Attributes** and add a value or a formula starting with `=`.
+- **Windows that cut the wall:** **Cut plane…** says which side sits flush with the wall.
 
-## Windows that cut the wall
+## What they do not do
 
-**Cut plane…** says which side of the component sits flush with the wall, and an arrow shows which way it cuts. The hole follows the window's size.
-
-## What it does not do
-
-There is no OnClick, no animation, and no geometry functions such as `FACEAREA`. On four real components compared with SketchUp 2026, every visible part ended up in the same place, and so did 23 of the 24 changes tried.
+Neither the extensions nor the program have some geometry functions, such as `FACEAREA`. On four real components compared with SketchUp 2026, the extension left every visible part in the same place, and so did 23 of the 24 changes tried.

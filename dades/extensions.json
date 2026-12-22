@@ -6,7 +6,7 @@
  {"slug": "tour-360", "img": "tour", "ids": ["visita_virtual"], "repo": "ingetrazo-render-studio-tour",
   "frase": {"ca": "Una visita virtual del projecte en un sol fitxer.", "es": "Una visita virtual del proyecto en un solo archivo.", "en": "A virtual tour of the project in a single file."}},
  {"slug": "components", "img": "components", "ids": ["dc_tools", "skp_dc_import"], "repo": "ingetrazo-skp-dc-import",
-  "frase": {"ca": "Els components de SketchUp, vius a IngeTrazo.", "es": "Los componentes de SketchUp, vivos en IngeTrazo.", "en": "SketchUp's components, alive in IngeTrazo."}},
+  "frase": {"ca": "Per a versions anteriors: IngeTrazo 0.6.6 ja ho fa sol.", "es": "Para versiones anteriores: IngeTrazo 0.6.6 ya lo hace solo.", "en": "For earlier versions: IngeTrazo 0.6.6 does it by itself."}},
  {"slug": "livepath", "img": "livepath", "ids": ["livepath"], "repo": "ingetrazo-livepath",
   "frase": {"ca": "Murs i baranes mentre dibuixes el recorregut.", "es": "Muros y barandillas mientras dibujas el recorrido.", "en": "Walls and railings as you draw the path."}},
  {"slug": "cte", "img": "escales", "ids": ["cte_stairs"], "repo": "ingetrazo-cte",

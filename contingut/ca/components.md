@@ -1,40 +1,44 @@
 # Components dinàmics i fitxers .skp
-Dues extensions per continuar fent servir els components dinàmics de SketchUp a IngeTrazo: obrir-los, canviar-ne les opcions, fer-ne de nous i tornar-los a exportar.
+IngeTrazo ja ho fa sol des de la versió 0.6.6. Aquestes dues extensions es mantenen per a qui treballa amb una versió anterior.
 
-![Opcions d'una finestra dinàmica](img/components.webp "Una finestra amb les seves opcions: fulles, tipus, mides, materials.")
+![Opcions d'una finestra dinàmica](img/components.webp "Una finestra amb les seves opcions: fulles, tipus, mides, materials. Captura feta amb l'extensió.")
 
-## Quines dues
+## Quan calen
 
-- **Components paramètrics des de .skp** obre i desa fitxers .skp conservant els components i les dades de cada peça. També porta les escenes i les llums d'Enscape.
-- **Components dinàmics: opcions i fórmules** canvia les opcions i en crea de nous. No necessita cap fitxer .skp.
+- **Amb IngeTrazo 0.6.6 o posterior**, no les instal·lis: el programa obre, canvia, crea i exporta components dinàmics.
+- **Amb una versió anterior**, encara et serveixen. La taula diu què hi falta.
 
-Cada una s'instal·la per separat i funciona sola.
+| Què fa | Extensió | Al programa des de |
+|---|---|---|
+| Canviar opcions, atributs i fórmules | Components dinàmics | 0.6.4 |
+| Pla de tall de finestres i portes | Components dinàmics | 0.6.5 |
+| Escalar redibuixant el component | Components dinàmics | 0.6.6 |
+| Obrir un .skp conservant les peces i les dades | Components paramètrics | 0.6.5 |
+| Llums i objectes d'Enscape | Components paramètrics | 0.6.5 |
+| Exportar un .skp amb els components dinàmics | Components paramètrics | 0.6.6 |
 
-## Obrir i exportar un .skp
+El motor de fórmules i els panells del programa parteixen d'aquestes extensions. Les dades es desen igual, i el programa llegeix els models que hi vas fer.
 
-1. Al menú **Extensions**, tria **Importa .skp mantenint els components…**.
-2. Treballa-hi com vulguis.
-3. Per tornar a SketchUp, tria **Exporta .skp amb components dinàmics…**. El fitxer és de format 2017, que obren totes les versions posteriors.
+## Com es fa al programa
 
-## Canviar un component
+1. **Obrir un .skp:** importa'l com qualsevol altre fitxer. Els components dinàmics arriben amb les opcions i les fórmules.
+2. **Canviar un component:** selecciona'l i ves a **Opcions del component**, al tauler **Propietats**.
+3. **Fer-ne un de nou:** al mateix lloc, prem **Atributs…**
+4. **Tornar a SketchUp:** exporta'l amb **SKP 2017 (.skp)…**
 
-1. Selecciona'l i obre **Opcions del component**.
-2. Canvia els valors i prem **Aplica**. Es redibuixa: còpies, peces amagades, mides, girs i materials.
+El programa també fa coses que les extensions no fan: les accions de clic (`onClick`) amb animació, i les finestres i portes d'un .skp que obren el forat en importar-les.
 
-També pots fer servir l'eina **Escala**: només surten els tiradors que el component permet, i en acabar es redibuixa en lloc d'estirar-se.
+## Què només tenen les extensions
 
-## Fer-ne un de nou
+L'ajuda del botó **?**, que explica cada atribut i cada funció amb un exemple, i l'accés des d'una barra pròpia i del menú del botó dret.
 
-1. Selecciona un grup i obre **Atributs del component**.
-2. Afegeix-hi un atribut: el component passa a ser dinàmic.
-3. Escriu un valor o una fórmula que comenci amb `=`, i decideix què en veurà qui el faci servir.
+## Si tens una versió anterior
 
-El botó **?** explica cada atribut i cada funció amb un exemple.
+- **Obrir i exportar:** al menú **Extensions**, tria **Importa .skp mantenint els components…** o **Exporta .skp amb components dinàmics…** El fitxer és de format 2017.
+- **Canviar un component:** selecciona'l, obre **Opcions del component**, canvia els valors i aplica'ls.
+- **Fer-ne un de nou:** selecciona un grup, obre **Atributs del component** i afegeix-hi un valor o una fórmula que comenci per `=`.
+- **Finestres que tallen el mur:** **Pla de tall…** diu quin costat queda arran de la paret.
 
-## Finestres que tallen el mur
+## Què no fan
 
-**Pla de tall…** diu quin costat del component va arran de paret, i una fletxa mostra cap on talla. El forat segueix la mida de la finestra.
-
-## Què no fa
-
-No hi ha OnClick, animacions ni algunes funcions de geometria com `FACEAREA`. En quatre components reals comparats amb SketchUp 2026, totes les peces visibles van quedar al mateix lloc, i també 23 dels 24 canvis provats.
+Ni les extensions ni el programa tenen algunes funcions de geometria, com `FACEAREA`. En quatre components reals comparats amb SketchUp 2026, l'extensió va deixar totes les peces visibles al mateix lloc, i també 23 dels 24 canvis provats.

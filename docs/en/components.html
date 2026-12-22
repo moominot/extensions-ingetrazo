@@ -1,33 +1,69 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Dynamic components and .skp files · Extensions for IngeTrazo</title><link rel="alternate" hreflang="ca" href="../ca/components.html"><link rel="alternate" hreflang="es" href="../es/components.html"><link rel="alternate" hreflang="en" href="../en/components.html"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Two extensions to keep using SketchUp&#x27;s dynamic components in IngeTrazo: open them, change their options, make new ones and export them back."><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" href="../estil.css"></head><body><a class="salta" href="#main">Skip to content</a><header class="marge"><div class="dins cap"><a class="marca" href="../en/index.html">Extensions for IngeTrazo</a><nav><a href="../en/index.html#extensions">Extensions</a><a href="../en/novetats.html">News</a><a href="../en/avancades.html">Early versions</a></nav><div class="llengues" role="group" aria-label="Language"><a href="../ca/components.html" lang="ca" hreflang="ca">Català</a><a href="../es/components.html" lang="es" hreflang="es">Castellano</a><a href="../en/components.html" lang="en" hreflang="en" aria-current=page>English</a></div></div></header>
-<main id=main><div class="marge"><article class="doc dins"><header><h1>Dynamic components and .skp files</h1><p>Two extensions to keep using SketchUp's dynamic components in IngeTrazo: open them, change their options, make new ones and export them back.</p></header><div class="cos"><figure><img src="../img/components.webp" alt="Options of a dynamic window" loading="lazy"><figcaption>A window with its options: leaves, type, sizes, materials (in Catalan).</figcaption></figure>
-<h2 id="components-s1">The two extensions</h2>
+<html lang="en"><head><meta charset="utf-8"><title>Dynamic components and .skp files · Extensions for IngeTrazo</title><link rel="alternate" hreflang="ca" href="../ca/components.html"><link rel="alternate" hreflang="es" href="../es/components.html"><link rel="alternate" hreflang="en" href="../en/components.html"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="IngeTrazo does this by itself since version 0.6.6. These two extensions are kept for anyone working with an earlier version."><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" href="../estil.css"></head><body><a class="salta" href="#main">Skip to content</a><header class="marge"><div class="dins cap"><a class="marca" href="../en/index.html">Extensions for IngeTrazo</a><nav><a href="../en/index.html#extensions">Extensions</a><a href="../en/novetats.html">News</a><a href="../en/avancades.html">Early versions</a></nav><div class="llengues" role="group" aria-label="Language"><a href="../ca/components.html" lang="ca" hreflang="ca">Català</a><a href="../es/components.html" lang="es" hreflang="es">Castellano</a><a href="../en/components.html" lang="en" hreflang="en" aria-current=page>English</a></div></div></header>
+<main id=main><div class="marge"><article class="doc dins"><header><h1>Dynamic components and .skp files</h1><p>IngeTrazo does this by itself since version 0.6.6. These two extensions are kept for anyone working with an earlier version.</p></header><div class="cos"><figure><img src="../img/components.webp" alt="Options of a dynamic window" loading="lazy"><figcaption>A window with its options: leaves, type, sizes, materials. Captured with the extension, in Catalan.</figcaption></figure>
+<h2 id="components-s1">When you need them</h2>
 <ul>
-<li><strong>Parametric components from .skp</strong> opens and saves .skp files keeping the components and each part's data. It also brings in scenes and Enscape lights.</li>
-<li><strong>Dynamic components: options and formulas</strong> changes options and makes new components. It needs no .skp file.</li>
+<li><strong>With IngeTrazo 0.6.6 or later</strong>, do not install them: the program opens, changes, creates and exports dynamic components.</li>
+<li><strong>With an earlier version</strong>, they are still useful. The table shows what it lacks.</li>
 </ul>
-<p>Each installs separately and works on its own.</p>
-<h2 id="components-s2">Opening and exporting a .skp</h2>
+<div class="taula"><table><thead>
+<tr>
+<th>What it does</th>
+<th>Extension</th>
+<th>In the program since</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Changing options, attributes and formulas</td>
+<td>Dynamic components</td>
+<td>0.6.4</td>
+</tr>
+<tr>
+<td>Cut plane of windows and doors</td>
+<td>Dynamic components</td>
+<td>0.6.5</td>
+</tr>
+<tr>
+<td>Scaling that redraws the component</td>
+<td>Dynamic components</td>
+<td>0.6.6</td>
+</tr>
+<tr>
+<td>Opening a .skp keeping its parts and data</td>
+<td>Parametric components</td>
+<td>0.6.5</td>
+</tr>
+<tr>
+<td>Enscape lights and objects</td>
+<td>Parametric components</td>
+<td>0.6.5</td>
+</tr>
+<tr>
+<td>Exporting a .skp with its dynamic components</td>
+<td>Parametric components</td>
+<td>0.6.6</td>
+</tr>
+</tbody>
+</table></div>
+<p>The program's formula engine and panels grew out of these extensions. The data is stored the same way, and the program reads the models you made with them.</p>
+<h2 id="components-s2">How to do it in the program</h2>
 <ol>
-<li>In the <strong>Extensions</strong> menu, choose <strong>Import .skp keeping components…</strong>.</li>
-<li>Work on it as you like.</li>
-<li>To go back to SketchUp, choose <strong>Export .skp with dynamic components…</strong>. The file is in the 2017 format, which every later version opens.</li>
+<li><strong>Open a .skp:</strong> import it like any other file. Dynamic components arrive with their options and formulas.</li>
+<li><strong>Change a component:</strong> select it and go to <strong>Component options</strong>, in the <strong>Properties</strong> panel.</li>
+<li><strong>Make a new one:</strong> in the same place, press <strong>Attributes…</strong></li>
+<li><strong>Go back to SketchUp:</strong> export it with <strong>SKP 2017 (.skp)…</strong></li>
 </ol>
-<h2 id="components-s3">Changing a component</h2>
-<ol>
-<li>Select it and open <strong>Component Options</strong>.</li>
-<li>Change the values and apply them. It is redrawn: copies, hidden parts, sizes, rotations and materials.</li>
-</ol>
-<p>You can also use the <strong>Scale</strong> tool: only the handles the component allows are shown, and when you finish it is redrawn instead of stretched.</p>
-<h2 id="components-s4">Making a new one</h2>
-<ol>
-<li>Select a group and open <strong>Component Attributes</strong>.</li>
-<li>Add an attribute, and the component becomes dynamic.</li>
-<li>Type a value or a formula starting with <code>=</code>, and decide what its users will see.</li>
-</ol>
-<p>The <strong>?</strong> button explains every attribute and function with an example.</p>
-<h2 id="components-s5">Windows that cut the wall</h2>
-<p><strong>Cut plane…</strong> says which side of the component sits flush with the wall, and an arrow shows which way it cuts. The hole follows the window's size.</p>
-<h2 id="components-s6">What it does not do</h2>
-<p>There is no OnClick, no animation, and no geometry functions such as <code>FACEAREA</code>. On four real components compared with SketchUp 2026, every visible part ended up in the same place, and so did 23 of the 24 changes tried.</p><section class="fitxa"><h2>Install it</h2><div class="taula"><table><thead><tr><th>Extension</th><th>In IngeTrazo's manager</th><th>Early</th></tr></thead><tbody><tr><td>Dynamic components: options and formulas</td><td>0.3.9</td><td>The same</td></tr><tr><td>Parametric components from .skp</td><td>0.9.0</td><td>The same</td></tr></tbody></table></div><p><a href="../en/avancades.html">How to install them</a> · <a href="https://github.com/moominot/ingetrazo-skp-dc-import">Code and issues on GitHub</a></p></section></div><aside class="lateral"><h2>On this page</h2><ul><li><a href="../en/components.html#components-s1">The two extensions</a></li><li><a href="../en/components.html#components-s2">Opening and exporting a .skp</a></li><li><a href="../en/components.html#components-s3">Changing a component</a></li><li><a href="../en/components.html#components-s4">Making a new one</a></li><li><a href="../en/components.html#components-s5">Windows that cut the wall</a></li><li><a href="../en/components.html#components-s6">What it does not do</a></li></ul><div class="altres"><h2>Other manuals</h2><ul><li><a href="../en/render-studio.html">Render Studio</a></li><li><a href="../en/biblioteca.html">Render Studio Library</a></li><li><a href="../en/tour-360.html">Render Studio 360 Tour</a></li><li><a href="../en/livepath.html">LivePath</a></li><li><a href="../en/cte.html">CTE Stairs and ramps</a></li><li><a href="../en/plant-studio.html">Plant Studio</a></li></ul></div></aside></article></div></main>
+<p>The program also does things the extensions do not: click actions (<code>onClick</code>) with animation, and windows and doors in a .skp that open their hole on import.</p>
+<h2 id="components-s3">What only the extensions have</h2>
+<p>The help behind the <strong>?</strong> button, which explains every attribute and function with an example, and access from their own toolbar and the right-click menu.</p>
+<h2 id="components-s4">If you have an earlier version</h2>
+<ul>
+<li><strong>Opening and exporting:</strong> in the <strong>Extensions</strong> menu, choose <strong>Import .skp keeping components…</strong> or <strong>Export .skp with dynamic components…</strong> The file is in the 2017 format.</li>
+<li><strong>Changing a component:</strong> select it, open <strong>Component Options</strong>, change the values and apply them.</li>
+<li><strong>Making a new one:</strong> select a group, open <strong>Component Attributes</strong> and add a value or a formula starting with <code>=</code>.</li>
+<li><strong>Windows that cut the wall:</strong> <strong>Cut plane…</strong> says which side sits flush with the wall.</li>
+</ul>
+<h2 id="components-s5">What they do not do</h2>
+<p>Neither the extensions nor the program have some geometry functions, such as <code>FACEAREA</code>. On four real components compared with SketchUp 2026, the extension left every visible part in the same place, and so did 23 of the 24 changes tried.</p><section class="fitxa"><h2>Install it</h2><div class="taula"><table><thead><tr><th>Extension</th><th>In IngeTrazo's manager</th><th>Early</th></tr></thead><tbody><tr><td>Dynamic components: options and formulas</td><td>0.3.9</td><td>The same</td></tr><tr><td>Parametric components from .skp</td><td>0.9.0</td><td>The same</td></tr></tbody></table></div><p><a href="../en/avancades.html">How to install them</a> · <a href="https://github.com/moominot/ingetrazo-skp-dc-import">Code and issues on GitHub</a></p></section></div><aside class="lateral"><h2>On this page</h2><ul><li><a href="../en/components.html#components-s1">When you need them</a></li><li><a href="../en/components.html#components-s2">How to do it in the program</a></li><li><a href="../en/components.html#components-s3">What only the extensions have</a></li><li><a href="../en/components.html#components-s4">If you have an earlier version</a></li><li><a href="../en/components.html#components-s5">What they do not do</a></li></ul><div class="altres"><h2>Other manuals</h2><ul><li><a href="../en/render-studio.html">Render Studio</a></li><li><a href="../en/biblioteca.html">Render Studio Library</a></li><li><a href="../en/tour-360.html">Render Studio 360 Tour</a></li><li><a href="../en/livepath.html">LivePath</a></li><li><a href="../en/cte.html">CTE Stairs and ramps</a></li><li><a href="../en/plant-studio.html">Plant Studio</a></li></ul></div></aside></article></div></main>
 <footer class="peu marge"><div class="dins"><p>An independent site by the author of the extensions. IngeTrazo is a project by ingelibre.</p><p>The extensions are GPL-3.0 or later. <a href="https://github.com/moominot/ingetrazo-cataleg">GitHub</a></p></div></footer><script src="../web.js"></script></body></html>

@@ -1,40 +1,44 @@
 # Componentes dinámicos y archivos .skp
-Dos extensiones para seguir usando los componentes dinámicos de SketchUp en IngeTrazo: abrirlos, cambiar sus opciones, hacer otros nuevos y volver a exportarlos.
+IngeTrazo ya lo hace solo desde la versión 0.6.6. Estas dos extensiones se mantienen para quien trabaja con una versión anterior.
 
-![Opciones de una ventana dinámica](img/components.webp "Una ventana con sus opciones: hojas, tipo, medidas, materiales (en catalán).")
+![Opciones de una ventana dinámica](img/components.webp "Una ventana con sus opciones: hojas, tipo, medidas, materiales. Captura hecha con la extensión, en catalán.")
 
-## Cuáles son
+## Cuándo hacen falta
 
-- **Componentes paramétricos desde .skp** abre y guarda archivos .skp conservando los componentes y los datos de cada pieza. También trae las escenas y las luces de Enscape.
-- **Componentes dinámicos: opciones y fórmulas** cambia las opciones y crea otros nuevos. No necesita ningún archivo .skp.
+- **Con IngeTrazo 0.6.6 o posterior**, no las instales: el programa abre, cambia, crea y exporta componentes dinámicos.
+- **Con una versión anterior**, todavía te sirven. La tabla dice qué le falta.
 
-Cada una se instala por separado y funciona sola.
+| Qué hace | Extensión | En el programa desde |
+|---|---|---|
+| Cambiar opciones, atributos y fórmulas | Componentes dinámicos | 0.6.4 |
+| Plano de corte de ventanas y puertas | Componentes dinámicos | 0.6.5 |
+| Escalar redibujando el componente | Componentes dinámicos | 0.6.6 |
+| Abrir un .skp conservando las piezas y los datos | Componentes paramétricos | 0.6.5 |
+| Luces y objetos de Enscape | Componentes paramétricos | 0.6.5 |
+| Exportar un .skp con los componentes dinámicos | Componentes paramétricos | 0.6.6 |
 
-## Abrir y exportar un .skp
+El motor de fórmulas y los paneles del programa parten de estas extensiones. Los datos se guardan igual, y el programa lee los modelos que hiciste con ellas.
 
-1. En el menú **Extensiones**, elige **Importar .skp conservando los componentes…**.
-2. Trabaja como quieras.
-3. Para volver a SketchUp, elige **Exportar .skp con componentes dinámicos…**. El archivo es de formato 2017, que abren todas las versiones posteriores.
+## Cómo se hace en el programa
 
-## Cambiar un componente
+1. **Abrir un .skp:** impórtalo como cualquier otro archivo. Los componentes dinámicos llegan con sus opciones y fórmulas.
+2. **Cambiar un componente:** selecciónalo y ve a **Opciones del componente**, en el panel **Propiedades**.
+3. **Hacer uno nuevo:** en el mismo sitio, pulsa **Atributos…**
+4. **Volver a SketchUp:** expórtalo con **SKP 2017 (.skp)…**
 
-1. Selecciónalo y abre **Opciones del componente**.
-2. Cambia los valores y aplícalos. Se redibuja: copias, piezas ocultas, medidas, giros y materiales.
+El programa también hace cosas que las extensiones no hacen: las acciones de clic (`onClick`) con animación, y las ventanas y puertas de un .skp que abren su hueco al importarlas.
 
-También puedes usar la herramienta **Escala**: solo aparecen los tiradores que el componente permite, y al acabar se redibuja en lugar de estirarse.
+## Qué tienen solo las extensiones
 
-## Hacer uno nuevo
+La ayuda del botón **?**, que explica cada atributo y cada función con un ejemplo, y el acceso desde una barra propia y el menú del botón derecho.
 
-1. Selecciona un grupo y abre **Atributos del componente**.
-2. Añade un atributo: el componente pasa a ser dinámico.
-3. Escribe un valor o una fórmula que empiece por `=`, y decide qué verá quien lo use.
+## Si tienes una versión anterior
 
-El botón **?** explica cada atributo y cada función con un ejemplo.
+- **Abrir y exportar:** en el menú **Extensiones**, elige **Importar .skp conservando los componentes…** o **Exportar .skp con componentes dinámicos…** El archivo es de formato 2017.
+- **Cambiar un componente:** selecciónalo, abre **Opciones del componente**, cambia los valores y aplícalos.
+- **Hacer uno nuevo:** selecciona un grupo, abre **Atributos del componente** y añade un valor o una fórmula que empiece por `=`.
+- **Ventanas que cortan el muro:** **Plano de corte…** dice qué lado queda a ras de la pared.
 
-## Ventanas que cortan el muro
+## Qué no hacen
 
-**Plano de corte…** dice qué lado del componente va a ras de la pared, y una flecha muestra hacia dónde corta. El hueco sigue la medida de la ventana.
-
-## Qué no hace
-
-No hay OnClick, animaciones ni algunas funciones de geometría como `FACEAREA`. En cuatro componentes reales comparados con SketchUp 2026, todas las piezas visibles quedaron en el mismo sitio, y también 23 de los 24 cambios probados.
+Ni las extensiones ni el programa tienen algunas funciones de geometría, como `FACEAREA`. En cuatro componentes reales comparados con SketchUp 2026, la extensión dejó todas las piezas visibles en el mismo sitio, y también 23 de los 24 cambios probados.
