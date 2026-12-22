@@ -3,6 +3,8 @@ Marca punts de vista al model i en surt una visita virtual de 360° en un sol fi
 
 ![Zones, punts i etiquetes al tauler](img/tour.webp "Les zones i els punts de la visita, sobre el model del Pavelló.")
 
+**[Obre la visita de mostra del Pavelló](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, feta amb aquesta extensió.
+
 ## Què necessites
 
 Render Studio i Blender 4.2 o posterior.

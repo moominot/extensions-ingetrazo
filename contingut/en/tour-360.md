@@ -3,6 +3,8 @@ Mark viewpoints on the model and get a 360° virtual tour in a single HTML file,
 
 ![Zones, points and labels in the panel](img/tour.webp "The tour's zones and points on the Pavilion model (interface in Catalan).")
 
+**[Open the sample tour of the Pavilion](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, made with this extension.
+
 ## What you need
 
 Render Studio and Blender 4.2 or later.

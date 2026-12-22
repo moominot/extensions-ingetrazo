@@ -3,6 +3,8 @@ Marca puntos de vista en el modelo y obtén una visita virtual de 360° en un so
 
 ![Zonas, puntos y etiquetas en el panel](img/tour.webp "Las zonas y los puntos de la visita, sobre el modelo del Pabellón (interfaz en catalán).")
 
+**[Abre la visita de muestra del Pabellón](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, hecha con esta extensión.
+
 ## Qué necesitas
 
 Render Studio y Blender 4.2 o posterior.
