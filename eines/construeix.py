@@ -116,19 +116,20 @@ def embolcall(ll, slug, url):
     lls = "".join(f'<a href="{url(l, slug)}" lang="{l}" hreflang="{l}"{" aria-current=page" if l == ll else ""}>{T[l]["nom_llengua"]}</a>'
                   for l in LLENGUES)
     franja = f'<div class="esborrany">{t["esborrany"]}</div>' if ESBORRANY else ""
-    return f'''{franja}<header class="marge"><div class="dins cap"><a class="marca" href="{url(ll, "index")}">{t["web"]}</a><nav>{menu}</nav><div class="llengues" role="group" aria-label="{t["llengua"]}">{lls}</div></div></header>
+    return f'''{franja}<header class="capcalera marge{" gran" if slug == "index" else ""}"><div class="dins cap"><a class="marca" href="{url(ll, "index")}"><img src="img/logo.svg" alt="" width="690" height="790"><span><b>Recursos CAD</b><small>{t["lema"] if slug == "index" else t["web"]}</small></span></a><nav>{menu}</nav><div class="llengues" role="group" aria-label="{t["llengua"]}">{lls}</div></div></header>
 <main>{principal(ll, slug, url)}</main>
 <footer class="peu marge"><div class="dins"><p>{t["peu"]}</p><p>{t["llicencia"]} <a href="{GH}ingetrazo-cataleg">GitHub</a></p></div></footer>'''
 
 
 FONT = ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" '
-        'href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap">')
+        'href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&display=swap"><link rel="stylesheet" '
+        'href="https://fonts.googleapis.com/css2?family=Inter:wght@700&text=Recursos%20CAD&display=swap">')
 
 
 def cap(titol, desc, base, extra=""):
     robots = '<meta name="robots" content="noindex">' if ESBORRANY else ""
     return (f'<meta charset="utf-8"><title>{esc(titol)}</title>{extra}<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<meta name="description" content="{esc(desc)}">{robots}{FONT}<link rel="stylesheet" href="{base}estil.css">')
+            f'<meta name="description" content="{esc(desc)}">{robots}<link rel="icon" href="{base}img/icona.svg" type="image/svg+xml">{FONT}<link rel="stylesheet" href="{base}estil.css">')
 
 
 def web():
@@ -143,7 +144,7 @@ def web():
     for ll in LLENGUES:
         (d / ll).mkdir()
         for s in PAGINES:
-            titol = T[ll]["web"] if s == "index" else f'{cos(ll, s)[0]} · {T[ll]["web"]}'
+            titol = f'{T[ll]["web"]} · Recursos CAD' if s == "index" else f'{cos(ll, s)[0]} · {T[ll]["web"]}'
             desc = T[ll]["desc"] if s == "index" else cos(ll, s)[1]
             alt = "".join(f'<link rel="alternate" hreflang="{l}" href="../{l}/{s}.html">' for l in LLENGUES)
             p = embolcall(ll, s, url).replace('="img/', '="../img/')

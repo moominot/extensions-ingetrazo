@@ -1,6 +1,6 @@
 {
 "ca": {
- "nom_llengua": "Català", "web": "Extensions per a IngeTrazo",
+ "nom_llengua": "Català", "web": "Extensions per a IngeTrazo", "lema": "Tutorials de dibuix, 3D i render",
  "desc": "Extensions lliures per a IngeTrazo: render, biblioteca de models, visites de 360°, escales i plantes. Manuals, novetats i versions avançades.",
  "menu": {"extensions": "Extensions", "novetats": "Novetats", "avancades": "Versions avançades"},
  "salta": "Salta al contingut", "llengua": "Llengua",
@@ -19,7 +19,7 @@
  "esborrany": "Esborrany", "altres": "Altres manuals"
 },
 "es": {
- "nom_llengua": "Castellano", "web": "Extensiones para IngeTrazo",
+ "nom_llengua": "Castellano", "web": "Extensiones para IngeTrazo", "lema": "Tutoriales de dibujo, 3D y render",
  "desc": "Extensiones libres para IngeTrazo: render, biblioteca de modelos, visitas de 360°, escaleras y plantas. Manuales, novedades y versiones avanzadas.",
  "menu": {"extensions": "Extensiones", "novetats": "Novedades", "avancades": "Versiones avanzadas"},
  "salta": "Saltar al contenido", "llengua": "Idioma",
@@ -38,7 +38,7 @@
  "esborrany": "Borrador", "altres": "Otros manuales"
 },
 "en": {
- "nom_llengua": "English", "web": "Extensions for IngeTrazo",
+ "nom_llengua": "English", "web": "Extensions for IngeTrazo", "lema": "Drawing, 3D and rendering tutorials",
  "desc": "Free extensions for IngeTrazo: rendering, a model library, 360° tours, stairs and plants. Manuals, news and early versions.",
  "menu": {"extensions": "Extensions", "novetats": "News", "avancades": "Early versions"},
  "salta": "Skip to content", "llengua": "Language",
