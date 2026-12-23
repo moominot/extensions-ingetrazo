@@ -98,11 +98,11 @@ td,th{padding:10px 16px 10px 0;border-bottom:1px solid var(--ratlla);vertical-al
 .esborrany{background:#6e1d0d;color:#fff;text-align:center;font-size:15px;padding:6px 16px}
 @media(min-width:901px){.gran .cap{display:grid;grid-template-columns:1fr auto;gap:0 28px}.gran .marca{grid-row:1/3}.gran nav{grid-area:2/2}.gran .llengues{grid-area:1/2;align-self:start;justify-content:flex-end}}
 @media(max-width:900px){
- .hero .sota{grid-template-columns:minmax(0,1fr);padding-right:0}.llosa{margin-top:0}.llums{padding:18px max(5vw,16px) 0}
+ .hero .sota{grid-template-columns:minmax(0,1fr);padding-right:0}.llosa{margin-top:0}.llums{order:-1;padding:12px max(5vw,16px) 20px}
  .llista li:nth-child(n){grid-column:span 6}
  .nova .dins,.doc{grid-template-columns:minmax(0,1fr)}
  .doc header{order:-2}.lateral{position:static;order:-1;margin:18px 0 8px}.lateral .altres{display:none}.lateral ul{margin-bottom:8px}}
 @media(max-width:560px){.llista li:nth-child(n){grid-column:1/-1}.llista{gap:32px 0}
  .hero .escena{aspect-ratio:4/3}.tira{grid-template-columns:minmax(0,1fr)}.tira.dos{grid-template-columns:repeat(2,minmax(0,1fr))}
- .llosa .segon{margin-left:0;display:block}.cap{gap:0 20px}.cap nav{width:100%;gap:0 14px;margin-top:6px}.gran .marca img{height:84px}body{font-size:16px}td,th{padding-right:10px;font-size:15px}}
+ .llosa .segon{margin-left:0;display:block}.llums div{gap:6px}.llums button{padding:0 11px;font-size:15px}.cap{gap:0 20px}.cap nav{width:100%;gap:0 14px;margin-top:6px}.gran .marca img{height:84px}body{font-size:16px}td,th{padding-right:10px;font-size:15px}}
 @media(prefers-reduced-motion:reduce){.hero .escena img{transition:none}}
