@@ -3,6 +3,10 @@ Qué ha cambiado en cada extensión, con lo más reciente arriba.
 
 ## Diciembre de 2026
 
+### 23 de diciembre · Render Studio 360 Tour 0.5.1
+
+Al terminar de generar la visita, el panel vuelve a decir «Hecho» aunque haya avisos sobre los enlaces. Esos avisos ahora salen traducidos y con el nombre de los puntos. No hace falta volver a generar las visitas.
+
 ### 22 de diciembre · Render Studio 0.38.0
 
 Estas son las novedades más visibles. La lista completa, en inglés, está en [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).

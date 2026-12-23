@@ -3,6 +3,10 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 23 December · Render Studio 360 Tour 0.5.1
+
+When a tour has been generated, the panel says «Done» again even if there are warnings about the links. Those warnings are now translated and name the points. There is no need to generate your tours again.
+
 ### 22 December · Render Studio 0.38.0
 
 These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).

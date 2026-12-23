@@ -3,6 +3,10 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 23 de desembre · Render Studio 360 Tour 0.5.1
+
+En acabar de generar la visita, el tauler torna a dir «Fet» encara que hi hagi avisos sobre els enllaços. Aquests avisos ara surten traduïts i amb el nom dels punts. No cal tornar a generar les visites.
+
 ### 22 de desembre · Render Studio 0.38.0
 
 Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.38.0).
