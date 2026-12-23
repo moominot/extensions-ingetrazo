@@ -94,7 +94,8 @@ def principal(ll, slug, url):
 <section class="banda marge" id="{url(ll, "index", "extensions").split("#")[-1]}"><div class="dins"><h2>{t["ext_titol"]}</h2><ul class="llista">{ext}</ul></div></section>
 <section class="banda marge nova"><div class="dins"><video src="img/caminants.mp4" poster="img/caminants.webp" autoplay muted loop playsinline controls aria-label="{esc(t["nov_titol"])}"></video>
 <div><h2>{t["nov_titol"]}</h2><p>{t["nov_text"]}</p><a href="{url(ll, "novetats")}">{t["nov_link"]}</a></div></div></section>
-<section class="banda marge abans"><div class="dins"><h2>{t["av_titol"]}</h2><p>{t["av_text"]}</p>{adreca(t)}<a class="mes" href="{url(ll, "avancades")}">{t["av_link"]}</a></div></section>'''
+<section class="banda marge abans"><div class="dins"><h2>{t["av_titol"]}</h2><p>{t["av_text"]}</p>{adreca(t)}<a class="mes" href="{url(ll, "avancades")}">{t["av_link"]}</a></div></section>
+<section class="banda marge gracies" id="ingetrazo"><div class="dins"><h2>{t["gr_titol"]}</h2><p>{t["gr_text"]}</p><a class="boto" href="{t["gr_url"]}">{t["gr_link"]}</a><a class="mes" href="https://github.com/ingelibre/ingetrazo">{t["gr_codi"]}</a></div></section>'''
     nom, entrada, h, seccions = cos(ll, slug)
     e = next((e for e in EXT if e["slug"] == slug), None)
     if e:
@@ -118,7 +119,7 @@ def embolcall(ll, slug, url):
     franja = f'<div class="esborrany">{t["esborrany"]}</div>' if ESBORRANY else ""
     return f'''{franja}<header class="capcalera marge{" gran" if slug == "index" else ""}"><div class="dins cap"><a class="marca" href="{url(ll, "index")}"><img src="img/logo.svg" alt="" width="690" height="790"><span><b>Recursos CAD</b><small>{t["lema"] if slug == "index" else t["web"]}</small></span></a><nav>{menu}</nav><div class="llengues" role="group" aria-label="{t["llengua"]}">{lls}</div></div></header>
 <main>{principal(ll, slug, url)}</main>
-<footer class="peu marge"><div class="dins"><p>{t["peu"]}</p><p>{t["llicencia"]} <a href="{GH}ingetrazo-cataleg">GitHub</a></p></div></footer>'''
+<footer class="peu marge"><div class="dins"><p>{t["peu_gracies"]}</p><p>{t["peu"]}</p><p>{t["llicencia"]} <a href="{GH}ingetrazo-cataleg">GitHub</a></p></div></footer>'''
 
 
 FONT = ('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" '

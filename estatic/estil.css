@@ -67,6 +67,7 @@ h1,h2,h3{font-weight:600;line-height:1.1;text-wrap:balance;margin:0}
 .nova video{width:100%}
 .nova a,.abans a.mes{font-weight:600}
 .abans{background:var(--bassa)}.abans p{max-width:40em}
+.gracies p{max-width:40em;margin:16px 0 24px}.gracies .boto{margin-right:18px}.gracies .mes{display:inline-block;padding:11px 0;font-weight:600}
 .adreca{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 22px;align-items:stretch}
 .adreca code{flex:1 1 min(320px,100%);background:light-dark(#fff,#0b1311);color:var(--tinta);padding:11px 14px;font-size:15px;overflow-wrap:anywhere}
 .doc .adreca code{background:var(--pla)}

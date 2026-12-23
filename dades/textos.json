@@ -15,7 +15,8 @@
  "copia": "Copia l'adreça", "copiat": "Copiada",
  "taula": ["Extensió", "Al gestor d'IngeTrazo", "Avançada"], "encara_no": "Encara no", "igual": "La mateixa",
  "nou": "encara no publicat", "index": "En aquesta pàgina", "codi": "Codi i errors a GitHub", "installa": "Instal·la-la", "retirada": "Per a versions anteriors a la 0.6.6", "al_gestor": "Al gestor", "avancada": "Avançada",
- "peu": "Web independent, feta per l'autor de les extensions. IngeTrazo és un projecte d'ingelibre.", "llicencia": "Les extensions són GPL-3.0 o posterior.",
+ "peu": "Web independent, feta per l'autor de les extensions.", "peu_gracies": "Fetes per a <a href='https://ingetrazo.com/'>IngeTrazo</a>, amb agraïment a Marco Sumari Tellez i a tota la comunitat.",
+ "gr_titol": "Gràcies, IngeTrazo", "gr_text": "Aquestes extensions existeixen gràcies a IngeTrazo, un modelador 3D lliure i gratuït per a arquitectura, enginyeria i disseny. Gràcies a Marco Sumari Tellez, que el va crear, i a tota la comunitat que el fa possible.", "gr_link": "Descobreix IngeTrazo", "gr_codi": "El projecte a GitHub", "gr_url": "https://ingetrazo.com/", "llicencia": "Les extensions són GPL-3.0 o posterior.",
  "esborrany": "Esborrany", "altres": "Altres manuals"
 },
 "es": {
@@ -34,7 +35,8 @@
  "copia": "Copiar la dirección", "copiat": "Copiada",
  "taula": ["Extensión", "En el gestor de IngeTrazo", "Avanzada"], "encara_no": "Aún no", "igual": "La misma",
  "nou": "aún sin publicar", "index": "En esta página", "codi": "Código y errores en GitHub", "installa": "Instálala", "retirada": "Para versiones anteriores a la 0.6.6", "al_gestor": "En el gestor", "avancada": "Avanzada",
- "peu": "Web independiente, hecha por el autor de las extensiones. IngeTrazo es un proyecto de ingelibre.", "llicencia": "Las extensiones son GPL-3.0 o posterior.",
+ "peu": "Web independiente, hecha por el autor de las extensiones.", "peu_gracies": "Hechas para <a href='https://ingetrazo.com/'>IngeTrazo</a>, con agradecimiento a Marco Sumari Tellez y a toda la comunidad.",
+ "gr_titol": "Gracias, IngeTrazo", "gr_text": "Estas extensiones existen gracias a IngeTrazo, un modelador 3D libre y gratuito para arquitectura, ingeniería y diseño. Gracias a Marco Sumari Tellez, su creador, y a toda la comunidad que lo hace posible.", "gr_link": "Descubre IngeTrazo", "gr_codi": "El proyecto en GitHub", "gr_url": "https://ingetrazo.com/", "llicencia": "Las extensiones son GPL-3.0 o posterior.",
  "esborrany": "Borrador", "altres": "Otros manuales"
 },
 "en": {
@@ -53,7 +55,8 @@
  "copia": "Copy the address", "copiat": "Copied",
  "taula": ["Extension", "In IngeTrazo's manager", "Early"], "encara_no": "Not yet", "igual": "The same",
  "nou": "not released yet", "index": "On this page", "codi": "Code and issues on GitHub", "installa": "Install it", "retirada": "For versions before 0.6.6", "al_gestor": "In the manager", "avancada": "Early",
- "peu": "An independent site by the author of the extensions. IngeTrazo is a project by ingelibre.", "llicencia": "The extensions are GPL-3.0 or later.",
+ "peu": "An independent site by the author of the extensions.", "peu_gracies": "Made for <a href='https://ingetrazo.com/en/'>IngeTrazo</a>, with thanks to Marco Sumari Tellez and the whole community.",
+ "gr_titol": "Thank you, IngeTrazo", "gr_text": "These extensions exist thanks to IngeTrazo, a free and open-source 3D modeler for architecture, engineering and design. Thank you to Marco Sumari Tellez, who created it, and to the whole community that makes it possible.", "gr_link": "Discover IngeTrazo", "gr_codi": "The project on GitHub", "gr_url": "https://ingetrazo.com/en/", "llicencia": "The extensions are GPL-3.0 or later.",
  "esborrany": "Draft", "altres": "Other manuals"
 }
 }
