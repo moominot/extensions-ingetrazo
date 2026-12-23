@@ -3,6 +3,10 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 23 December · Render Studio 360 Tour 0.5.2
+
+Panoramas now use the materials you have set in Render Studio: double-sided glass, relief, maps. Until now the Tour did not read them, and glass drawn as a single face could show a circle. To correct a tour you have already published, generate it again.
+
 ### 23 December · Render Studio 360 Tour 0.5.1
 
 When a tour has been generated, the panel says «Done» again even if there are warnings about the links. Those warnings are now translated and name the points. There is no need to generate your tours again.

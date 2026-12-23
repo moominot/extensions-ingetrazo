@@ -3,6 +3,10 @@ Qué ha cambiado en cada extensión, con lo más reciente arriba.
 
 ## Diciembre de 2026
 
+### 23 de diciembre · Render Studio 360 Tour 0.5.2
+
+Las panorámicas ahora usan los materiales que has ajustado en Render Studio: vidrios de doble cara, relieves, mapas. Hasta ahora el Tour no los leía, y en los vidrios dibujados con una sola cara podía verse un círculo. Para corregir una visita ya publicada, vuelve a generarla.
+
 ### 23 de diciembre · Render Studio 360 Tour 0.5.1
 
 Al terminar de generar la visita, el panel vuelve a decir «Hecho» aunque haya avisos sobre los enlaces. Esos avisos ahora salen traducidos y con el nombre de los puntos. No hace falta volver a generar las visitas.

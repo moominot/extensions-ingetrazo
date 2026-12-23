@@ -3,6 +3,10 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 23 de desembre · Render Studio 360 Tour 0.5.2
+
+Les panoràmiques ara fan servir els materials que has ajustat a Render Studio: vidres de doble cara, relleus, mapes. Fins ara el Tour no els llegia, i als vidres dibuixats amb una sola cara s'hi podia veure un cercle. Per corregir una visita ja publicada, torna-la a generar.
+
 ### 23 de desembre · Render Studio 360 Tour 0.5.1
 
 En acabar de generar la visita, el tauler torna a dir «Fet» encara que hi hagi avisos sobre els enllaços. Aquests avisos ara surten traduïts i amb el nom dels punts. No cal tornar a generar les visites.
