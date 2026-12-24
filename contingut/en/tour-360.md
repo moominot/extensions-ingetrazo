@@ -26,3 +26,7 @@ Links between points are worked out from what can be seen from each spot. When y
 ## On a phone and with a headset
 
 The tour has gyroscope, Cardboard and in-browser virtual reality modes. All three only work when the file is served over https, for example from GitHub Pages. In Cardboard mode everything is done by looking: points, labels and the menu.
+
+### VR headset testers wanted
+
+The virtual reality mode for headsets such as Meta Quest **has not been tested on a real device yet**. If you have one, open the [sample tour](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html) in the headset's browser and [tell us how it went on GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/issues): which model you have, whether you can enter and whether you can move from one point to another. Cardboard mode, with a phone inside a cardboard viewer, is a separate one.

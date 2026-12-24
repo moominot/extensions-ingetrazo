@@ -26,3 +26,7 @@ Els enllaços entre punts es calculen sols segons què es veu des de cada lloc. 
 ## Al mòbil i amb ulleres
 
 La visita té giroscopi, mode Cardboard i realitat virtual al navegador. Tots tres només funcionen si el fitxer es serveix per https, per exemple amb GitHub Pages. En mode Cardboard, tot es fa mirant: els punts, les etiquetes i el menú.
+
+### Busquem provadors amb ulleres VR
+
+El mode de realitat virtual per a ulleres com les Meta Quest **encara no s'ha provat amb un aparell real**. Si en tens, obre la [visita de mostra](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html) amb el navegador de les ulleres i [explica'ns com ha anat a GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/issues): quin model tens, si hi pots entrar i si et pots moure d'un punt a l'altre. El mode Cardboard, amb el mòbil dins unes ulleres de cartró, és un altre.

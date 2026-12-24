@@ -26,3 +26,7 @@ Los enlaces entre puntos se calculan solos según lo que se ve desde cada lugar.
 ## En el móvil y con gafas
 
 La visita tiene giroscopio, modo Cardboard y realidad virtual en el navegador. Los tres solo funcionan si el archivo se sirve por https, por ejemplo con GitHub Pages. En modo Cardboard, todo se hace mirando: los puntos, las etiquetas y el menú.
+
+### Buscamos probadores con gafas VR
+
+El modo de realidad virtual para gafas como las Meta Quest **todavía no se ha probado con un aparato real**. Si tienes unas, abre la [visita de muestra](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html) con el navegador de las gafas y [cuéntanos cómo ha ido en GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/issues): qué modelo tienes, si puedes entrar y si puedes moverte de un punto a otro. El modo Cardboard, con el móvil dentro de unas gafas de cartón, es otro.
