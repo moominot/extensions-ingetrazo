@@ -22,6 +22,7 @@
   {"tut": "bib-components", "titol": {"ca": "Els components del dibuix", "es": "Los componentes del dibujo", "en": "The components in your drawing"}}
  ],
  "tour-360": [
-  {"tut": "tour-360", "titol": {"ca": "La teva visita virtual de 360°", "es": "Tu visita virtual de 360°", "en": "Your 360° virtual tour"}}
+  {"tut": "tour-360-v2", "titol": {"ca": "Una visita de 360° del teu projecte", "es": "Una visita de 360° de tu proyecto", "en": "A 360° tour of your project"}},
+  {"tut": "tour-interruptors", "titol": {"ca": "Interruptors i etiquetes", "es": "Interruptores y etiquetas", "en": "Switches and labels"}}
  ]
 }
