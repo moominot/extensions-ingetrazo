@@ -3,6 +3,22 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 24 December · Render Studio 0.39.0
+
+These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).
+
+**Realistic forest and mountains.** They are in **Environment**, under the horizon. The look's sky and clouds show above them and its sun lights them, so they change with the hour, at night too.
+
+![The Pavilion with a forest behind it](img/bosc.webp "The Barcelona Pavilion with the realistic forest behind it.")
+
+**Big models and lawns with EEVEE.** The live preview moves much faster over grass, and big models no longer lose shadows when the graphics card has enough memory.
+
+- **Glass:** a double-sided option for panes drawn as a single face, and **translucency** for opal glass.
+- **Pick a material** with a click on the preview's picture.
+- **360° photos with the sky cut out:** the gap is filled with the look's sky.
+- **Outlines of big models:** the window no longer stops for minutes on each render.
+- **Lawns:** the ground under the grass no longer glitters.
+
 ### 23 December · Render Studio 360 Tour 0.5.2
 
 Panoramas now use the materials you have set in Render Studio: double-sided glass, relief, maps. Until now the Tour did not read them, and glass drawn as a single face could show a circle. To correct a tour you have already published, generate it again.

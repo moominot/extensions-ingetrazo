@@ -3,6 +3,22 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 24 de desembre · Render Studio 0.39.0
+
+Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).
+
+**Boscos i muntanyes realistes.** Són a **Entorn**, dins l'horitzó. El cel i els núvols de l'aspecte es veuen per damunt, i el sol els il·lumina: canvien amb l'hora, també de nit.
+
+![El Pavelló amb un bosc al fons](img/bosc.webp "El Pavelló de Barcelona amb el bosc realista al fons.")
+
+**Models grans i gespa amb EEVEE.** La vista prèvia es mou molt més de pressa sobre la gespa, i ja no falten ombres als models grans si la targeta gràfica té prou memòria.
+
+- **Vidres:** opció de doble cara per als dibuixats amb una sola cara, i **translucidesa** per fer vidre opal.
+- **Triar un material** amb un clic a la imatge de la vista prèvia.
+- **Fotos de 360° amb el cel retallat:** el forat s'omple amb el cel de l'aspecte.
+- **Contorns dels models grans:** la finestra ja no queda aturada uns minuts a cada render.
+- **Gespa:** el terra de sota ja no fa punts brillants.
+
 ### 23 de desembre · Render Studio 360 Tour 0.5.2
 
 Les panoràmiques ara fan servir els materials que has ajustat a Render Studio: vidres de doble cara, relleus, mapes. Fins ara el Tour no els llegia, i als vidres dibuixats amb una sola cara s'hi podia veure un cercle. Per corregir una visita ja publicada, torna-la a generar.

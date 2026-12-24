@@ -3,7 +3,11 @@ Marca puntos de vista en el modelo y obtén una visita virtual de 360° en un so
 
 ![Zonas, puntos y etiquetas en el panel](img/tour.webp "Las zonas y los puntos de la visita, sobre el modelo del Pabellón (interfaz en catalán).")
 
-**[Abre la visita de muestra del Pabellón](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, hecha con esta extensión.
+**[Abre la visita de muestra del Pabellón](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, hecha con esta extensión: ocho puntos, dos mapas y un vídeo del recorrido.
+
+![La visita de muestra, abierta en el navegador](img/visita-mostra.webp "La visita de muestra, en el punto de llegada.")
+
+La muestra ya lleva interruptores (hora del día, pared de luz y mobiliario) y botones dentro de las etiquetas. Son de la próxima versión: en la 0.5.2 todavía no están. {nou}
 
 ## Qué necesitas
 

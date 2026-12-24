@@ -23,7 +23,7 @@ Two switches decide what the preview follows: **Follow the camera** and **Follow
 
 - **Main:** presets, light, camera and quality.
 - **Style:** surface, outlines and finish. They combine: white model with outlines, sketch on paper, watercolour, X-ray.
-- **Environment:** sun and sky, shadows, background, ground, horizon and fog.
+- **Environment:** sun and sky, shadows, background, ground, horizon and fog. The horizon can be a realistic forest or mountains since 0.39.0.
 - **Section:** the drawing's section planes, with the cap and outline of the cut.
 - **Output:** projection, size, format, post-processing layers and what to render.
 

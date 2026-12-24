@@ -3,7 +3,11 @@ Marca punts de vista al model i en surt una visita virtual de 360° en un sol fi
 
 ![Zones, punts i etiquetes al tauler](img/tour.webp "Les zones i els punts de la visita, sobre el model del Pavelló.")
 
-**[Obre la visita de mostra del Pavelló](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, feta amb aquesta extensió.
+**[Obre la visita de mostra del Pavelló](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, feta amb aquesta extensió: vuit punts, dos mapes i un vídeo del recorregut.
+
+![La visita de mostra, oberta al navegador](img/visita-mostra.webp "La visita de mostra, al punt d'arribada.")
+
+La mostra ja porta interruptors (hora del dia, paret de llum i mobiliari) i botons dins les etiquetes. Són de la pròxima versió: a la 0.5.2 encara no hi són. {nou}
 
 ## Què necessites
 

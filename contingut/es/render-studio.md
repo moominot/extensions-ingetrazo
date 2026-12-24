@@ -23,7 +23,7 @@ Dos interruptores deciden qué sigue la vista previa: **Seguir la cámara** y **
 
 - **Principal:** preajustes, luz, cámara y calidad.
 - **Estilo:** superficie, contornos y acabado. Se combinan: maqueta blanca con contornos, boceto sobre papel, acuarela, rayos X.
-- **Entorno:** sol y cielo, sombras, fondo, suelo, horizonte y niebla.
+- **Entorno:** sol y cielo, sombras, fondo, suelo, horizonte y niebla. El horizonte puede ser un bosque o unas montañas realistas desde la 0.39.0.
 - **Sección:** los planos de corte del dibujo, con la tapa y el contorno del corte.
 - **Salida:** proyección, tamaño, formato, capas de postprocesado y qué se renderiza.
 

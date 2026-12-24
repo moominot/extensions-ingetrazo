@@ -23,7 +23,7 @@ Dos interruptors decideixen què segueix la vista prèvia: **Segueix la càmera*
 
 - **Principal:** predefinits, llum, càmera i qualitat.
 - **Estil:** superfície, contorns i acabat. Es combinen: maqueta blanca amb contorns, esbós sobre paper, aquarel·la, raig X.
-- **Entorn:** sol i cel, ombres, fons, terra, horitzó i boira.
+- **Entorn:** sol i cel, ombres, fons, terra, horitzó i boira. L'horitzó pot ser un bosc o unes muntanyes realistes des de la 0.39.0.
 - **Secció:** els plans de tall del dibuix, amb la tapa i el contorn del tall.
 - **Sortida:** projecció, mida, format, capes de post-processat i què es renderitza.
 

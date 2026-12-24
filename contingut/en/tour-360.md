@@ -3,7 +3,11 @@ Mark viewpoints on the model and get a 360° virtual tour in a single HTML file,
 
 ![Zones, points and labels in the panel](img/tour.webp "The tour's zones and points on the Pavilion model (interface in Catalan).")
 
-**[Open the sample tour of the Pavilion](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, made with this extension.
+**[Open the sample tour of the Pavilion](https://moominot.github.io/ingetrazo-render-studio-tour/docs/exemples/pavello-mies/pavello-mies.html)**, made with this extension: eight points, two maps and a video walk-through.
+
+![The sample tour, open in the browser](img/visita-mostra.webp "The sample tour, at the arrival point.")
+
+The sample already has switches (time of day, light wall and furniture) and buttons inside labels. They belong to the next version and are not in 0.5.2. {nou}
 
 ## What you need
 
