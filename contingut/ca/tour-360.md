@@ -25,7 +25,7 @@ Els enllaços entre punts es calculen sols segons què es veu des de cada lloc. 
 
 ## Al mòbil i amb ulleres
 
-La visita té giroscopi, mode Cardboard i realitat virtual al navegador. Tots tres només funcionen si el fitxer es serveix per https, per exemple amb GitHub Pages. En mode Cardboard, tot es fa mirant: els punts, les etiquetes i el menú.
+La visita té giroscopi, mode Cardboard i realitat virtual al navegador. Tots tres només funcionen si el fitxer es serveix per https, per exemple amb GitHub Pages. En mode Cardboard, tot es fa mirant: els punts, les etiquetes i el menú. El giroscopi i el mode Cardboard s'han provat amb un Xiaomi 17T.
 
 ### Busquem provadors amb ulleres VR
 

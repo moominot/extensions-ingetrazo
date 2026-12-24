@@ -25,7 +25,7 @@ Links between points are worked out from what can be seen from each spot. When y
 
 ## On a phone and with a headset
 
-The tour has gyroscope, Cardboard and in-browser virtual reality modes. All three only work when the file is served over https, for example from GitHub Pages. In Cardboard mode everything is done by looking: points, labels and the menu.
+The tour has gyroscope, Cardboard and in-browser virtual reality modes. All three only work when the file is served over https, for example from GitHub Pages. In Cardboard mode everything is done by looking: points, labels and the menu. The gyroscope and Cardboard mode have been tested with a Xiaomi 17T.
 
 ### VR headset testers wanted
 

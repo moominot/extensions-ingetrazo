@@ -25,7 +25,7 @@ Los enlaces entre puntos se calculan solos según lo que se ve desde cada lugar.
 
 ## En el móvil y con gafas
 
-La visita tiene giroscopio, modo Cardboard y realidad virtual en el navegador. Los tres solo funcionan si el archivo se sirve por https, por ejemplo con GitHub Pages. En modo Cardboard, todo se hace mirando: los puntos, las etiquetas y el menú.
+La visita tiene giroscopio, modo Cardboard y realidad virtual en el navegador. Los tres solo funcionan si el archivo se sirve por https, por ejemplo con GitHub Pages. En modo Cardboard, todo se hace mirando: los puntos, las etiquetas y el menú. El giroscopio y el modo Cardboard se han probado con un Xiaomi 17T.
 
 ### Buscamos probadores con gafas VR
 
