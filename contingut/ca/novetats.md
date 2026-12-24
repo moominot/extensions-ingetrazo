@@ -3,6 +3,10 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 24 de desembre · Render Studio 360 Tour 0.6.1
+
+Al mòbil, amb el giroscopi, un interruptor de dues opcions canviava tot sol cada dos segons mentre el miraves. Ara canvia un sol cop, i no hi torna fins que mires a un altre lloc i tornes. S'ha provat en un mòbil simulat. Per corregir una visita ja publicada, torna-la a generar: no es refà cap panoràmica.
+
 ### 24 de desembre · Render Studio 360 Tour 0.6.0
 
 Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/releases/tag/v0.6.0).

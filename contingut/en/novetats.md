@@ -3,6 +3,10 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 24 December · Render Studio 360 Tour 0.6.1
+
+On a phone with the gyroscope, a switch with two options changed back and forth by itself every couple of seconds while you looked at it. Now it changes once, and again only after you look away and back. Tested on a simulated phone. To correct a tour you have already published, generate it again: no panorama is rendered again.
+
 ### 24 December · Render Studio 360 Tour 0.6.0
 
 These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/releases/tag/v0.6.0).
