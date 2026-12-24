@@ -1,0 +1,30 @@
+{
+ "predefinits": {
+  "id": "YS2fK4yDeAI",
+  "durada": "1:10"
+ },
+ "ajustaments": {
+  "id": "2-oxALWdDyQ",
+  "durada": "1:05"
+ },
+ "motors": {
+  "id": "jPVHHt79WVs",
+  "durada": "1:03"
+ },
+ "natural": {
+  "id": "nakuXNffq30",
+  "durada": "1:15"
+ },
+ "llums": {
+  "id": "BgWf8ZSteIA",
+  "durada": "1:13"
+ },
+ "fons": {
+  "id": "woilCVawACw",
+  "durada": "1:08"
+ },
+ "materials": {
+  "id": "Wrx1hh8_cNo",
+  "durada": "1:02"
+ }
+}

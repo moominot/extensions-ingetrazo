@@ -18,7 +18,7 @@ def dades(nom):
     return json.loads((ARREL / "dades" / nom).read_text(encoding="utf8"))
 
 
-T, EXT, NOMS, VER, RET = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions", "retirades"))
+T, EXT, NOMS, VER, RET, TUT, VIS = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions", "retirades", "tutorials", "tutorials-visibles"))
 SLUGS = [e["slug"] for e in EXT]
 PAGINES = ["index", "novetats", "avancades"] + SLUGS
 esc = html.escape
@@ -43,6 +43,14 @@ def taula(ll, ids):
                   + (f'<a href="{esc(v["zip"])}">{v["avancada"]}</a>' if nova else t["igual"]) + "</td></tr>")
     caps = "".join(f"<th>{c}</th>" for c in t["taula"])
     return f'<div class="taula"><table><thead><tr>{caps}</tr></thead><tbody>{files}</tbody></table></div>'
+
+
+def tutorials(ll, slug):
+    """Els videotutorials de la fitxa que ja pot veure tothom (eines/tutorials.py). Si no n'hi ha cap, res."""
+    t = T[ll]
+    files = "".join(f'<li><a href="https://www.youtube.com/watch?v={VIS[x["tut"]]["id"]}"><img src="img/tut-{x["tut"]}.webp" alt="" width="640" height="360" loading="lazy">'
+                    f'<b>{x["titol"][ll]}</b></a><span>{VIS[x["tut"]]["durada"]}</span></li>' for x in TUT.get(slug, []) if x["tut"] in VIS)
+    return files and f'<section class="tutorials"><h2 id="{slug}-s0">{t["tut_titol"]}</h2><p>{t["tut_text"]}</p><ul>{files}</ul></section>'
 
 
 def figura(m):
@@ -99,6 +107,9 @@ def principal(ll, slug, url):
     nom, entrada, h, seccions = cos(ll, slug)
     e = next((e for e in EXT if e["slug"] == slug), None)
     if e:
+        if videos := tutorials(ll, slug):
+            h += videos
+            seccions.insert(0, ("s0", t["tut_titol"]))
         h += (f'<section class="fitxa"><h2>{t["retirada" if e["ids"][0] in RET else "installa"]}</h2>{taula(ll, e["ids"])}<p><a href="{url(ll, "avancades", "avancades-s2") if e["ids"][0] in RET else url(ll, "avancades")}">{t["av_link"]}</a> · '
               f'<a href="{GH}{e["repo"]}">{t["codi"]}</a></p></section>')
     idx = "".join(f'<li><a href="{url(ll, slug, slug + "-" + i)}">{s}</a></li>' for i, s in seccions)

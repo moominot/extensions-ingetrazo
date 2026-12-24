@@ -1,0 +1,26 @@
+{
+ "render-studio": [
+  {"tut": "primer-render-v2", "titol": {"ca": "El teu primer render", "es": "Tu primer render", "en": "Your first render"}},
+  {"tut": "predefinits", "titol": {"ca": "Predefinits", "es": "Preajustes", "en": "Presets"}},
+  {"tut": "ajustaments", "titol": {"ca": "Ajustaments ràpids", "es": "Ajustes rápidos", "en": "Quick settings"}},
+  {"tut": "motors", "titol": {"ca": "Motors: EEVEE i Cycles", "es": "Motores: EEVEE y Cycles", "en": "Engines: EEVEE and Cycles"}},
+  {"tut": "natural", "titol": {"ca": "Llum natural: sol, hora i data", "es": "Luz natural: sol, hora y fecha", "en": "Natural light: sun, time and date"}},
+  {"tut": "llums", "titol": {"ca": "Llums: downlights, tires LED i IES", "es": "Luces: downlights, tiras LED e IES", "en": "Lights: downlights, LED strips and IES"}},
+  {"tut": "fons", "titol": {"ca": "Fons: cel, 360°, imatges i colors", "es": "Fondos: cielo, 360°, imágenes y colores", "en": "Backgrounds: sky, 360°, images and colours"}},
+  {"tut": "materials", "titol": {"ca": "Materials: reflex, relleu i teixits", "es": "Materiales: reflejo, relieve y tejidos", "en": "Materials: reflection, relief and fabrics"}},
+  {"tut": "paisatge-v2", "titol": {"ca": "Terra i entorn", "es": "Terreno y entorno", "en": "Ground and surroundings"}},
+  {"tut": "proxies", "titol": {"ca": "Proxies: arbres detallats i lleugers", "es": "Proxies: árboles detallados y ligeros", "en": "Proxies: detailed trees that stay light"}},
+  {"tut": "acabat", "titol": {"ca": "Tipus d'acabat: contorn i aquarel·la", "es": "Tipos de acabado: contorno y acuarela", "en": "Finishes: outline and watercolour"}},
+  {"tut": "post", "titol": {"ca": "Postproducció", "es": "Posproducción", "en": "Post-production"}},
+  {"tut": "expert", "titol": {"ca": "Mode expert", "es": "Modo experto", "en": "Expert mode"}}
+ ],
+ "biblioteca": [
+  {"tut": "bib-models", "titol": {"ca": "Models per al teu projecte", "es": "Modelos para tu proyecto", "en": "Models for your project"}},
+  {"tut": "bib-materials", "titol": {"ca": "Materials, fons i llums", "es": "Materiales, fondos y luces", "en": "Materials, backgrounds and lights"}},
+  {"tut": "bib-cataleg", "titol": {"ca": "El teu catàleg", "es": "Tu catálogo", "en": "Your catalogue"}},
+  {"tut": "bib-components", "titol": {"ca": "Els components del dibuix", "es": "Los componentes del dibujo", "en": "The components in your drawing"}}
+ ],
+ "tour-360": [
+  {"tut": "tour-360", "titol": {"ca": "La teva visita virtual de 360°", "es": "Tu visita virtual de 360°", "en": "Your 360° virtual tour"}}
+ ]
+}

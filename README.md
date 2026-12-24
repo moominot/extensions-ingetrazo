@@ -15,6 +15,12 @@ uv run --no-project python eines/versions.py
 uv run --no-project --with markdown==3.7 python eines/construeix.py
 ```
 
+Per afegir a les fitxes els videotutorials que ja siguin públics, abans de construir-la:
+
+```
+uv run --no-project --with pillow python eines/tutorials.py
+```
+
 Les versions surten del [catàleg oficial](https://github.com/ingelibre/ingetrazo-extensions) i del [catàleg propi](https://github.com/moominot/ingetrazo-cataleg).
 
 La web és independent. IngeTrazo és un projecte d'[ingelibre](https://github.com/ingelibre/ingetrazo). Les figures de persones vénen de Microsoft Rocketbox (© 2020 Microsoft, llicència MIT).
