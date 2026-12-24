@@ -3,6 +3,15 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 25 de desembre · Plant Studio 0.3.1
+
+**Enfiladisses en parets grans.** L'heura ja no deixa un costat de la paret buit, i la buguenvíl·lea conserva les fulles. Es continua respectant el límit de triangles: si fulles i flors no hi caben, se'n posen menys de totes dues.
+
+- El missatge de sota el botó Planta es llegeix més bé.
+- El panell i els noms de les plantes són en 18 idiomes més. No els ha revisat ningú que els parli de naixement.
+
+Les plantes són esquemàtiques: no pretenen ser fidels a la realitat.
+
 ### 24 de desembre · Render Studio 360 Tour 0.6.1
 
 Al mòbil, amb el giroscopi, un interruptor de dues opcions canviava tot sol cada dos segons mentre el miraves. Ara canvia un sol cop, i no hi torna fins que mires a un altre lloc i tornes. S'ha provat en un mòbil simulat. Per corregir una visita ja publicada, torna-la a generar: no es refà cap panoràmica.

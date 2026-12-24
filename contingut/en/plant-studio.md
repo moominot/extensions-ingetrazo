@@ -1,6 +1,8 @@
 # Plant Studio
 Generated garden plants, light enough to plant by the hundred. You decide how many triangles each one may have.
 
+**They are schematic: they do not aim to be true to life.**
+
 ![Climbers, cacti and trees](img/plantes.webp "Some of the included plants, drawn outside IngeTrazo.")
 
 ## Four kinds

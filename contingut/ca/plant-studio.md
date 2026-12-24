@@ -1,6 +1,8 @@
 # Plant Studio
 Plantes de jardí generades, prou lleugeres per plantar-ne centenars. Tu decideixes quants triangles pot tenir cada una.
 
+**Són esquemàtiques: no pretenen ser fidels a la realitat.**
+
 ![Enfiladisses, cactus i arbres](img/plantes.webp "Algunes de les plantes incloses, dibuixades fora d'IngeTrazo.")
 
 ## Quatre menes

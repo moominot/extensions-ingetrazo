@@ -3,6 +3,15 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 25 December · Plant Studio 0.3.1
+
+**Climbers on large walls.** Ivy no longer leaves one side of the wall bare, and bougainvillea keeps its leaves. The triangle limit is still respected: when leaves and flowers do not fit, there are fewer of both.
+
+- The message under the Plant button is easier to read.
+- The panel and the plant names are in 18 more languages. They have not been checked by native speakers.
+
+The plants are schematic: they do not aim to be true to life.
+
 ### 24 December · Render Studio 360 Tour 0.6.1
 
 On a phone with the gyroscope, a switch with two options changed back and forth by itself every couple of seconds while you looked at it. Now it changes once, and again only after you look away and back. Tested on a simulated phone. To correct a tour you have already published, generate it again: no panorama is rendered again.

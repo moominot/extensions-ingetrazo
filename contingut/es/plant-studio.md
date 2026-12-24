@@ -1,6 +1,8 @@
 # Plant Studio
 Plantas de jardín generadas, lo bastante ligeras para plantar cientos. Tú decides cuántos triángulos puede tener cada una.
 
+**Son esquemáticas: no pretenden ser fieles a la realidad.**
+
 ![Trepadoras, cactus y árboles](img/plantes.webp "Algunas de las plantas incluidas, dibujadas fuera de IngeTrazo.")
 
 ## Cuatro clases

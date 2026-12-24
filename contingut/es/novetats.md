@@ -3,6 +3,15 @@ Qué ha cambiado en cada extensión, con lo más reciente arriba.
 
 ## Diciembre de 2026
 
+### 25 de diciembre · Plant Studio 0.3.1
+
+**Trepadoras en paredes grandes.** La hiedra ya no deja un lado de la pared vacío, y la buganvilla conserva las hojas. Se sigue respetando el límite de triángulos: si hojas y flores no caben, se ponen menos de ambas.
+
+- El mensaje de debajo del botón Planta se lee mejor.
+- El panel y los nombres de las plantas están en 18 idiomas más. No los ha revisado ningún hablante nativo.
+
+Las plantas son esquemáticas: no pretenden ser fieles a la realidad.
+
 ### 24 de diciembre · Render Studio 360 Tour 0.6.1
 
 En el móvil, con el giroscopio, un interruptor de dos opciones cambiaba solo cada dos segundos mientras lo mirabas. Ahora cambia una sola vez, y no vuelve a hacerlo hasta que miras a otro sitio y vuelves. Se ha probado en un móvil simulado. Para corregir una visita ya publicada, vuelve a generarla: no se rehace ninguna panorámica.
