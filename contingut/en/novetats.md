@@ -3,6 +3,22 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 24 December · Render Studio 360 Tour 0.6.0
+
+These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/releases/tag/v0.6.0).
+
+**Switches.** A button on the model changes the panorama without moving you: lights, furniture, time of day. A point can have several, and one can depend on another.
+
+![A switch open in the tour](img/tour-interruptors.webp "The time of day switch, open, and the furniture one.")
+
+- **Labels:** they can hold buttons to other points, open only with a click and no longer cover each other.
+- **Gyroscope:** with the phone held sideways, labels and arrows stay upright. What you keep in the centre opens by itself, and touch still works.
+- **Smoother movement** with the gyroscope and in Cardboard.
+- **Full-screen videos**, in Cardboard too when they are MP4 files. YouTube and Vimeo do not play there.
+- **Each point's light:** every panorama has the light of its own scene. Before, they could all come out with the first one's.
+
+The smoother movement, full-screen videos and new labels have only been tested on a simulated phone. To have all this in a tour you have already published, generate it again.
+
 ### 24 December · Render Studio 0.39.0
 
 These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).

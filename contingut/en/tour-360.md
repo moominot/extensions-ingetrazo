@@ -7,7 +7,7 @@ Mark viewpoints on the model and get a 360° virtual tour in a single HTML file,
 
 ![The sample tour, open in the browser](img/visita-mostra.webp "The sample tour, at the arrival point.")
 
-The sample already has switches (time of day, light wall and furniture) and buttons inside labels. They belong to the next version and are not in 0.5.2. {nou}
+The sample has switches (time of day, light wall and furniture) and buttons inside labels, both available since 0.6.0.
 
 ## What you need
 
@@ -22,6 +22,18 @@ Render Studio and Blender 4.2 or later.
 5. Choose the title, theme and resolution (1024 to try it out, 2048 or 4096) and press **Generate**.
 
 Links between points are worked out from what can be seen from each spot. When you generate the tour again, only the points that changed are rendered.
+
+## Switches and labels
+
+![A switch open in the tour](img/tour-interruptors.webp "The time of day switch, open, and the furniture one.")
+
+**Switches.** They change the panorama without moving you: lights on or off, other furniture, another hour.
+
+1. Select a point, press **Add action** and click where its button goes.
+2. Fill in the options. The first is what is already shown; each of the others has a scene of its own.
+3. Select each option in the tree, adjust the model or the light and press the update button.
+
+**Buttons to other points.** A label can hold buttons that lead to other points. With several, it works as a lift.
 
 ## On a phone and with a headset
 

@@ -7,7 +7,7 @@ Marca punts de vista al model i en surt una visita virtual de 360° en un sol fi
 
 ![La visita de mostra, oberta al navegador](img/visita-mostra.webp "La visita de mostra, al punt d'arribada.")
 
-La mostra ja porta interruptors (hora del dia, paret de llum i mobiliari) i botons dins les etiquetes. Són de la pròxima versió: a la 0.5.2 encara no hi són. {nou}
+La mostra porta interruptors (hora del dia, paret de llum i mobiliari) i botons dins les etiquetes, tots dos des de la 0.6.0.
 
 ## Què necessites
 
@@ -22,6 +22,18 @@ Render Studio i Blender 4.2 o posterior.
 5. Tria el títol, el tema i la resolució (1024 per provar, 2048 o 4096) i prem **Genera**.
 
 Els enllaços entre punts es calculen sols segons què es veu des de cada lloc. Si tornes a generar la visita, només es refan els punts que han canviat.
+
+## Interruptors i etiquetes
+
+![Un interruptor obert a la visita](img/tour-interruptors.webp "L'interruptor de l'hora del dia, obert, i el del mobiliari.")
+
+**Interruptors.** Canvien la panoràmica sense moure't de lloc: llums enceses o apagades, un altre mobiliari, una altra hora.
+
+1. Selecciona un punt, prem **Afegeix una acció** i clica on ha d'anar el botó.
+2. Posa-hi les opcions. La primera és el que ja es veu; cada una de les altres té una escena pròpia.
+3. Selecciona cada opció a l'arbre, ajusta el model o la llum i prem el botó d'actualitzar.
+
+**Botons a altres punts.** Dins d'una etiqueta pots posar botons que porten a altres punts. Amb uns quants, l'etiqueta fa d'ascensor.
 
 ## Al mòbil i amb ulleres
 

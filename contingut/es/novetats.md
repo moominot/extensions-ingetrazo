@@ -3,6 +3,22 @@ Qué ha cambiado en cada extensión, con lo más reciente arriba.
 
 ## Diciembre de 2026
 
+### 24 de diciembre · Render Studio 360 Tour 0.6.0
+
+Estas son las novedades más visibles. La lista completa, en inglés, está en [GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/releases/tag/v0.6.0).
+
+**Interruptores.** Un botón en el modelo cambia la panorámica sin moverte del sitio: luces, mobiliario, hora del día. Un punto puede tener varios, y uno puede depender de otro.
+
+![Un interruptor abierto en la visita](img/tour-interruptors.webp "El interruptor de la hora del día, abierto, y el del mobiliario.")
+
+- **Etiquetas:** pueden llevar botones a otros puntos, se abren solo con un clic y ya no se tapan entre ellas.
+- **Giroscopio:** con el móvil en horizontal, las etiquetas y las flechas quedan derechas. Lo que mantienes en el centro se abre solo, y puedes seguir tocando la pantalla.
+- **Movimiento más suave** con el giroscopio y con Cardboard.
+- **Vídeos a pantalla completa**, también con Cardboard si son MP4. Los de YouTube y Vimeo no se ven ahí.
+- **Luz de cada punto:** cada panorámica sale con la luz de su escena. Antes podían salir todas con la de la primera.
+
+El movimiento suave, los vídeos a pantalla completa y las etiquetas nuevas solo se han probado en un móvil simulado. Para tenerlo en una visita ya publicada, vuelve a generarla.
+
 ### 24 de diciembre · Render Studio 0.39.0
 
 Estas son las novedades más visibles. La lista completa, en inglés, está en [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).

@@ -7,7 +7,7 @@ Marca puntos de vista en el modelo y obtén una visita virtual de 360° en un so
 
 ![La visita de muestra, abierta en el navegador](img/visita-mostra.webp "La visita de muestra, en el punto de llegada.")
 
-La muestra ya lleva interruptores (hora del día, pared de luz y mobiliario) y botones dentro de las etiquetas. Son de la próxima versión: en la 0.5.2 todavía no están. {nou}
+La muestra lleva interruptores (hora del día, pared de luz y mobiliario) y botones dentro de las etiquetas, ambos desde la 0.6.0.
 
 ## Qué necesitas
 
@@ -22,6 +22,18 @@ Render Studio y Blender 4.2 o posterior.
 5. Elige el título, el tema y la resolución (1024 para probar, 2048 o 4096) y pulsa **Generar**.
 
 Los enlaces entre puntos se calculan solos según lo que se ve desde cada lugar. Si vuelves a generar la visita, solo se rehacen los puntos que han cambiado.
+
+## Interruptores y etiquetas
+
+![Un interruptor abierto en la visita](img/tour-interruptors.webp "El interruptor de la hora del día, abierto, y el del mobiliario.")
+
+**Interruptores.** Cambian la panorámica sin moverte del sitio: luces encendidas o apagadas, otro mobiliario, otra hora.
+
+1. Selecciona un punto, pulsa **Añade una acción** y haz clic donde debe ir el botón.
+2. Pon las opciones. La primera es lo que ya se ve; cada una de las demás tiene una escena propia.
+3. Selecciona cada opción en el árbol, ajusta el modelo o la luz y pulsa el botón de actualizar.
+
+**Botones a otros puntos.** Dentro de una etiqueta puedes poner botones que llevan a otros puntos. Con varios, la etiqueta hace de ascensor.
 
 ## En el móvil y con gafas
 

@@ -3,6 +3,22 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 24 de desembre · Render Studio 360 Tour 0.6.0
+
+Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio-tour/releases/tag/v0.6.0).
+
+**Interruptors.** Un botó al model canvia la panoràmica sense moure't de lloc: llums, mobiliari, hora del dia. Un punt en pot tenir uns quants, i un pot dependre d'un altre.
+
+![Un interruptor obert a la visita](img/tour-interruptors.webp "L'interruptor de l'hora del dia, obert, i el del mobiliari.")
+
+- **Etiquetes:** poden dur botons a altres punts, s'obren només amb un clic i ja no es tapen entre elles.
+- **Giroscopi:** amb el mòbil en horitzontal, les etiquetes i les fletxes queden dretes. El que mantens al centre s'obre sol, i pots continuar tocant la pantalla.
+- **Moviment més suau** amb el giroscopi i amb Cardboard.
+- **Vídeos a pantalla completa**, també amb Cardboard si són MP4. Els de YouTube i Vimeo no s'hi veuen.
+- **Llum de cada punt:** cada panoràmica surt amb la llum de la seva escena. Abans podien sortir totes amb la de la primera.
+
+El moviment suau, els vídeos a pantalla completa i les etiquetes noves només s'han provat en un mòbil simulat. Per posar-ho en una visita ja publicada, torna-la a generar.
+
 ### 24 de desembre · Render Studio 0.39.0
 
 Les novetats més visibles són aquestes. La llista sencera, en anglès, és a [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).
