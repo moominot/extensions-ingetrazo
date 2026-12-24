@@ -12,7 +12,8 @@
   {"tut": "proxies", "titol": {"ca": "Proxies: arbres detallats i lleugers", "es": "Proxies: árboles detallados y ligeros", "en": "Proxies: detailed trees that stay light"}},
   {"tut": "acabat", "titol": {"ca": "Tipus d'acabat: contorn i aquarel·la", "es": "Tipos de acabado: contorno y acuarela", "en": "Finishes: outline and watercolour"}},
   {"tut": "post", "titol": {"ca": "Postproducció", "es": "Posproducción", "en": "Post-production"}},
-  {"tut": "expert", "titol": {"ca": "Mode expert", "es": "Modo experto", "en": "Expert mode"}}
+  {"tut": "expert", "titol": {"ca": "Mode expert", "es": "Modo experto", "en": "Expert mode"}},
+  {"tut": "video", "titol": {"ca": "Com fer un vídeo", "es": "Cómo hacer un vídeo", "en": "How to make a video"}}
  ],
  "biblioteca": [
   {"tut": "bib-models", "titol": {"ca": "Models per al teu projecte", "es": "Modelos para tu proyecto", "en": "Models for your project"}},
