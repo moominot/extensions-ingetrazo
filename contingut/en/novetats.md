@@ -7,17 +7,19 @@ What changed in each extension, newest first.
 
 These are the changes you will notice most. The full list is on [GitHub](https://github.com/moominot/ingetrazo-render-studio/releases/tag/v0.39.0).
 
+**Big models and lawns with EEVEE.** The live preview moves much faster over grass, and big models no longer lose shadows when the graphics card has enough memory.
+
 **Realistic forest and mountains.** They are in **Environment**, under the horizon. The look's sky and clouds show above them and its sun lights them, so they change with the hour, at night too.
 
 ![The Pavilion with a forest behind it](img/bosc.webp "The Barcelona Pavilion with the realistic forest behind it.")
-
-**Big models and lawns with EEVEE.** The live preview moves much faster over grass, and big models no longer lose shadows when the graphics card has enough memory.
 
 - **Glass:** a double-sided option for panes drawn as a single face, and **translucency** for opal glass.
 - **Pick a material** with a click on the preview's picture.
 - **360° photos with the sky cut out:** the gap is filled with the look's sky.
 - **Outlines of big models:** the window no longer stops for minutes on each render.
 - **Lawns:** the ground under the grass no longer glitters.
+- **Size of a material's picture:** a change reaches every face that wears it, moved, turned and imported ones included. Those you scaled by hand keep theirs.
+- **Sliders in Materials and Lights:** the change is applied when you let go, and they no longer stick.
 
 ### 23 December · Render Studio 360 Tour 0.5.2
 
