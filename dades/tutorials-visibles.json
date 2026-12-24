@@ -1,4 +1,8 @@
 {
+ "primer-render-v2": {
+  "id": "F-N0PihsMNc",
+  "durada": "0:53"
+ },
  "predefinits": {
   "id": "YS2fK4yDeAI",
   "durada": "1:10"
@@ -26,5 +30,41 @@
  "materials": {
   "id": "Wrx1hh8_cNo",
   "durada": "1:02"
+ },
+ "paisatge-v2": {
+  "id": "i6K3_xd5YXY",
+  "durada": "1:37"
+ },
+ "proxies": {
+  "id": "Pnph3dItPKI",
+  "durada": "0:58"
+ },
+ "acabat": {
+  "id": "yc88fNkcVt0",
+  "durada": "1:32"
+ },
+ "post": {
+  "id": "lU9_35NghKE",
+  "durada": "1:17"
+ },
+ "expert": {
+  "id": "Pmc6AR_-a3Q",
+  "durada": "2:26"
+ },
+ "bib-models": {
+  "id": "gurix93yVkA",
+  "durada": "1:15"
+ },
+ "bib-materials": {
+  "id": "chMSPQCDFj4",
+  "durada": "1:23"
+ },
+ "bib-cataleg": {
+  "id": "e5xVQ2_UwmU",
+  "durada": "1:02"
+ },
+ "bib-components": {
+  "id": "aEZvqnjtPBc",
+  "durada": "1:14"
  }
 }
