@@ -18,9 +18,10 @@ def dades(nom):
     return json.loads((ARREL / "dades" / nom).read_text(encoding="utf8"))
 
 
-T, EXT, NOMS, VER, RET, TUT, VIS = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions", "retirades", "tutorials", "tutorials-visibles"))
+T, EXT, NOMS, VER, RET, TUT, VIS, ESTILS = (dades(n + ".json") for n in ("textos", "extensions", "noms", "versions", "retirades", "tutorials", "tutorials-visibles", "estils"))
 SLUGS = [e["slug"] for e in EXT]
-PAGINES = ["index", "novetats", "avancades"] + SLUGS
+PAGINES = ["index", "estils", "novetats", "avancades"] + SLUGS
+REPO_ESTILS = GH + "ingetrazo-render-styles"
 esc = html.escape
 
 
@@ -53,6 +54,23 @@ def tutorials(ll, slug):
     return files and f'<section class="tutorials"><h2 id="{slug}-s0">{t["tut_titol"]}</h2><p>{t["tut_text"]}</p><ul>{files}</ul></section>'
 
 
+def galeria(ll):
+    """Els estils compartits (eines/estils.py). Els que es publiquin després els afegeix web.js, amb el catàleg de data-estils."""
+    t = T[ll]
+    base = REPO_ESTILS.replace("github.com", "raw.githubusercontent.com") + "/main/"
+    out = ""
+    for grup, titol in t["estils_grups"].items():
+        files = ""
+        for e in (e for e in ESTILS if e["category"] == grup):
+            autor = f'<a href="{esc(e["author_url"])}">{esc(e["author"])}</a>' if e["author_url"].startswith("https://") else esc(e["author"])
+            files += (f'<li data-id="{e["id"]}"><img src="img/compartit-{e["id"]}.webp" alt="" loading="lazy"><h3>{esc(e["names"].get(ll) or e["name"])}</h3>'
+                      f'<p>{esc(e["descriptions"].get(ll) or e["description"])}</p><p class="autor">{t["estil_de"]} {autor}</p>'
+                      f'<a class="boto" href="{REPO_ESTILS}/raw/main/{esc(e["file"])}">{t["baixa"]}</a></li>')
+        out += (f'<h2>{titol}</h2><ul class="estils" data-estils="{base}" data-grup="{grup}" '
+                f'data-de="{t["estil_de"]}" data-baixa="{t["baixa"]}">{files}</ul>')
+    return out
+
+
 def figura(m):
     a = dict(re.findall(r'(\w+)="([^"]*)"', m.group(1)))
     src = a["src"]
@@ -73,6 +91,7 @@ def cos(ll, slug):
     h = re.sub(r"<p>\s*<img ([^>]*?)/?>\s*</p>", figura, h)
     h = h.replace("{nou}", f'<span class="nou">{T[ll]["nou"]}</span>')
     h = h.replace("<p>{versions}</p>", taula(ll, [i for e in EXT for i in e["ids"] if i not in RET]))
+    h = h.replace("<p>{estils}</p>", galeria(ll))
     h = h.replace("<p>{cataleg}</p>", adreca(T[ll]))
     h = re.sub(r"(?<!taula\">)<table>\n(.*?)</table>", r'<div class="taula"><table>\1</table></div>', h, flags=re.S)
     # Una llista tallada per l'adreça continua numerant on era.
@@ -124,7 +143,7 @@ def embolcall(ll, slug, url):
     t = T[ll]
     actual = lambda s: ' aria-current="page"' if s == slug else ""
     menu = (f'<a href="{url(ll, "index", "extensions")}">{t["menu"]["extensions"]}</a>'
-            + "".join(f'<a href="{url(ll, s)}"{actual(s)}>{t["menu"][s]}</a>' for s in ("novetats", "avancades")))
+            + "".join(f'<a href="{url(ll, s)}"{actual(s)}>{t["menu"][s]}</a>' for s in ("estils", "novetats", "avancades")))
     lls = "".join(f'<a href="{url(l, slug)}" lang="{l}" hreflang="{l}"{" aria-current=page" if l == ll else ""}>{T[l]["nom_llengua"]}</a>'
                   for l in LLENGUES)
     franja = f'<div class="esborrany">{t["esborrany"]}</div>' if ESBORRANY else ""

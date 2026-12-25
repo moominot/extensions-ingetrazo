@@ -3,6 +3,13 @@ Qué ha cambiado en cada extensión, con lo más reciente arriba.
 
 ## Diciembre de 2026
 
+### 26 de diciembre · Estilos para Render Studio
+
+**Cuarenta y nueve estilos para descargar.** Bauhaus, cianotipo, manga, pop art, autocromo o clave baja: un clic cambia los colores, los contornos, las sombras y el fondo del render. Están en la página [Estilos](estils.html), gratis y sin obligación de citar a nadie, y funcionan con Render Studio 0.39.0.
+
+- **Comparte los tuyos:** la misma página explica cómo enviarlos.
+- Las imágenes de ejemplo están hechas con Cycles. Con EEVEE no se han probado y pueden salir distintas.
+
 ### 25 de diciembre · Plant Studio 0.3.1
 
 **Trepadoras en paredes grandes.** La hiedra ya no deja un lado de la pared vacío, y la buganvilla conserva las hojas. Se sigue respetando el límite de triángulos: si hojas y flores no caben, se ponen menos de ambas.

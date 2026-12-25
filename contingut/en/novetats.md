@@ -3,6 +3,13 @@ What changed in each extension, newest first.
 
 ## December 2026
 
+### 26 December · Styles for Render Studio
+
+**Forty-nine styles to download.** Bauhaus, blueprint, manga, pop art, autochrome or low key: one click changes the render's colours, outlines, shadows and background. They are on the [Styles](estils.html) page, free and with no need to credit anyone, and they work with Render Studio 0.39.0.
+
+- **Share yours:** the same page says how to send them.
+- The example pictures were made with Cycles. They have not been tried with EEVEE and may look different there.
+
 ### 25 December · Plant Studio 0.3.1
 
 **Climbers on large walls.** Ivy no longer leaves one side of the wall bare, and bougainvillea keeps its leaves. The triangle limit is still respected: when leaves and flowers do not fit, there are fewer of both.

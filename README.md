@@ -15,6 +15,12 @@ uv run --no-project python eines/versions.py
 uv run --no-project --with markdown==3.7 python eines/construeix.py
 ```
 
+Per posar al dia la galeria d'estils, abans de construir-la (surten del [repositori d'estils](https://github.com/moominot/ingetrazo-render-styles)):
+
+```
+uv run --no-project python eines/estils.py
+```
+
 Per afegir a les fitxes els videotutorials que ja siguin públics, abans de construir-la:
 
 ```

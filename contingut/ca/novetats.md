@@ -3,6 +3,13 @@ Què ha canviat a cada extensió, amb la més recent a dalt.
 
 ## Desembre de 2026
 
+### 26 de desembre · Estils per a Render Studio
+
+**Quaranta-nou estils per baixar.** Bauhaus, cianotip, manga, pop art, autocrom o clau baixa: un clic canvia els colors, els contorns, les ombres i el fons del render. Són a la pàgina [Estils](estils.html), gratuïts i sense obligació de citar ningú, i funcionen amb Render Studio 0.39.0.
+
+- **Comparteix els teus:** la mateixa pàgina explica com enviar-los.
+- Les imatges d'exemple són fetes amb Cycles. Amb EEVEE no s'han provat i poden sortir diferents.
+
 ### 25 de desembre · Plant Studio 0.3.1
 
 **Enfiladisses en parets grans.** L'heura ja no deixa un costat de la paret buit, i la buguenvíl·lea conserva les fulles. Es continua respectant el límit de triangles: si fulles i flors no hi caben, se'n posen menys de totes dues.

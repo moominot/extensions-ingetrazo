@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "aiguada-beaux-arts",
+  "name": "Aiguada Beaux-Arts",
+  "names": {
+   "es": "Aguada Beaux-Arts",
+   "en": "Beaux-Arts wash"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Aiguada de tons terrosos sobre paper, com una làmina acadèmica.",
+  "descriptions": {
+   "es": "Aguada de tonos terrosos sobre papel, como una lámina académica.",
+   "en": "Earth-coloured wash on paper, like an academic plate."
+  },
+  "tags": [
+   "aquarel·la",
+   "dibuix"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/aiguada-beaux-arts/aiguada-beaux-arts.rspreset",
+  "sha256": "6a9293265926dcc99c941a9c52ae3b55e4d9302a4c21b248a1d6194960214fff",
+  "size": 62379,
+  "image": "estils/aiguada-beaux-arts/exemple.webp"
+ },
+ {
+  "id": "albumina-1855",
+  "name": "Albúmina · 1855",
+  "names": {
+   "es": "Albúmina · 1855",
+   "en": "Albumen print · 1855"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Sèpia, cel buit i vores fosques, com les primeres fotografies d'edificis.",
+  "descriptions": {
+   "es": "Sepia, cielo vacío y bordes oscuros, como las primeras fotografías de edificios.",
+   "en": "Sepia, a blank sky and dark edges, like the first photographs of buildings."
+  },
+  "tags": [
+   "arquitectura",
+   "sèpia"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/albumina-1855/albumina-1855.rspreset",
+  "sha256": "62deb4ab9283304da69271566d6aef0350fa81aa40ae5aa02c5020fa5c9bb0eb",
+  "size": 958404,
+  "image": "estils/albumina-1855/exemple.webp"
+ },
+ {
+  "id": "anunci-amb-blanc-1960",
+  "name": "Anunci amb blanc · 1960",
+  "names": {
+   "es": "Anuncio con blanco · 1960",
+   "en": "White-space advert · 1960"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i negre suau sobre un fons gairebé blanc, amb lloc per al text.",
+  "descriptions": {
+   "es": "Blanco y negro suave sobre un fondo casi blanco, con sitio para el texto.",
+   "en": "Soft black and white on a near-white background, with room for text."
+  },
+  "tags": [
+   "producte",
+   "publicitat",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/anunci-amb-blanc-1960/anunci-amb-blanc-1960.rspreset",
+  "sha256": "f3034142b342ec8403358de37aeaec5ff7076d79603435420e0a224e0f23df4b",
+  "size": 941482,
+  "image": "estils/anunci-amb-blanc-1960/exemple.webp"
+ },
+ {
+  "id": "anys-50",
+  "name": "Anys 50",
+  "names": {
+   "es": "Años 50",
+   "en": "The 1950s"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Verd aigua, crema i ombres corall, sobre paper.",
+  "descriptions": {
+   "es": "Verde agua, crema y sombras coral, sobre papel.",
+   "en": "Aqua, cream and coral shadows, on paper."
+  },
+  "tags": [
+   "retro"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/anys-50/anys-50.rspreset",
+  "sha256": "0b54b2da816e32b4381be3f9435e373e6d534daa00ae46e18f030cfcc1aa7fef",
+  "size": 81502,
+  "image": "estils/anys-50/exemple.webp"
+ },
+ {
+  "id": "autocrom-1907",
+  "name": "Autocrom · 1907",
+  "names": {
+   "es": "Autocromo · 1907",
+   "en": "Autochrome · 1907"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Color apagat i gra gruixut, com les primeres plaques de color.",
+  "descriptions": {
+   "es": "Color apagado y grano grueso, como las primeras placas en color.",
+   "en": "Muted colour and coarse grain, like the first colour plates."
+  },
+  "tags": [
+   "arquitectura",
+   "color",
+   "gra"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/autocrom-1907/autocrom-1907.rspreset",
+  "sha256": "396205969de555159838209ec1757681386f4eb98d5b520013f2c6aa62fe4dd1",
+  "size": 841949,
+  "image": "estils/autocrom-1907/exemple.webp"
+ },
+ {
+  "id": "bauhaus",
+  "name": "Bauhaus",
+  "names": {},
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Superfícies crues, contorn negre i ombres planes de color blau, sobre paper.",
+  "descriptions": {
+   "es": "Superficies crudas, contorno negro y sombras planas de color azul, sobre papel.",
+   "en": "Off-white surfaces, black outlines and flat blue shadows, on paper."
+  },
+  "tags": [
+   "bauhaus",
+   "avantguardes",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/bauhaus/bauhaus.rspreset",
+  "sha256": "08117686536fbafc34b18ded9346fda03afd6938c79feef8e916750543be725a",
+  "size": 74572,
+  "image": "estils/bauhaus/exemple.webp"
+ },
+ {
+  "id": "bodego-net-1985",
+  "name": "Bodegó net · 1985",
+  "names": {
+   "es": "Bodegón limpio · 1985",
+   "en": "Clean still life · 1985"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Producte sobre blanc pur, amb una ombra suau.",
+  "descriptions": {
+   "es": "Producto sobre blanco puro, con una sombra suave.",
+   "en": "A product on pure white, with a light shadow."
+  },
+  "tags": [
+   "producte",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/bodego-net-1985/bodego-net-1985.rspreset",
+  "sha256": "53eac4f63d50990af13a8a3e7a76a1fd85f918b14c3e82657fa72ee1b09bf54e",
+  "size": 27861,
+  "image": "estils/bodego-net-1985/exemple.webp"
+ },
+ {
+  "id": "brutalisme",
+  "name": "Brutalisme",
+  "names": {
+   "es": "Brutalismo",
+   "en": "Brutalism"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Gris de formigó, ombres gairebé negres i textura rugosa.",
+  "descriptions": {
+   "es": "Gris de hormigón, sombras casi negras y textura rugosa.",
+   "en": "Concrete grey, nearly black shadows and a rough texture."
+  },
+  "tags": [
+   "gris"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/brutalisme/brutalisme.rspreset",
+  "sha256": "5bcf4214f71e5a9048ea000b4816f70b30b41a92597c9bf00a9ceab6a43f1e31",
+  "size": 86258,
+  "image": "estils/brutalisme/exemple.webp"
+ },
+ {
+  "id": "carbo-i-sanguina",
+  "name": "Carbó i sanguina",
+  "names": {
+   "es": "Carbón y sanguina",
+   "en": "Charcoal and sanguine"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Línies de sanguina i ombres ratllades de carbó sobre paper torrat.",
+  "descriptions": {
+   "es": "Líneas de sanguina y sombras rayadas de carbón sobre papel tostado.",
+   "en": "Sanguine lines and hatched charcoal shadows on tan paper."
+  },
+  "tags": [
+   "dibuix",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/carbo-i-sanguina/carbo-i-sanguina.rspreset",
+  "sha256": "cb0b0557ac5feaa766a4f82a7b30ea4f0653c738d69d6be41a583363d345fbc6",
+  "size": 100841,
+  "image": "estils/carbo-i-sanguina/exemple.webp"
+ },
+ {
+  "id": "cartell-de-viatges",
+  "name": "Cartell de viatges",
+  "names": {
+   "es": "Cartel de viajes",
+   "en": "Travel poster"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blau, ocre i ombres morades planes, sense contorns.",
+  "descriptions": {
+   "es": "Azul, ocre y sombras moradas planas, sin contornos.",
+   "en": "Blue, ochre and flat purple shadows, with no outlines."
+  },
+  "tags": [
+   "cartell"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/cartell-de-viatges/cartell-de-viatges.rspreset",
+  "sha256": "043b5dfd867c5886a7bde8289d8e74c3bde005fd7b151f7fa8e1ad84bac43027",
+  "size": 76784,
+  "image": "estils/cartell-de-viatges/exemple.webp"
+ },
+ {
+  "id": "cartell-suis",
+  "name": "Cartell suís",
+  "names": {
+   "es": "Cartel suizo",
+   "en": "Swiss poster"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i vermell plans, sense contorns ni textura.",
+  "descriptions": {
+   "es": "Blanco y rojo planos, sin contornos ni textura.",
+   "en": "Flat white and red, with no outlines or texture."
+  },
+  "tags": [
+   "cartell"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/cartell-suis/cartell-suis.rspreset",
+  "sha256": "04209722531f4c167d23dbe21b7fb83d1756b3c8556ef6078d020955ed3cd1c2",
+  "size": 15431,
+  "image": "estils/cartell-suis/exemple.webp"
+ },
+ {
+  "id": "cataleg-tecnic-1962",
+  "name": "Catàleg tècnic · 1962",
+  "names": {
+   "es": "Catálogo técnico · 1962",
+   "en": "Technical catalogue · 1962"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Llum uniforme, sense ombres i sobre un fons clar neutre.",
+  "descriptions": {
+   "es": "Luz uniforme, sin sombras y sobre un fondo claro neutro.",
+   "en": "Even light with no shadows, on a pale neutral background."
+  },
+  "tags": [
+   "producte",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/cataleg-tecnic-1962/cataleg-tecnic-1962.rspreset",
+  "sha256": "e2ee9259106a6ac82d85abbbb92ad92f21c5b5b87292fdf46768a79460a96574",
+  "size": 24906,
+  "image": "estils/cataleg-tecnic-1962/exemple.webp"
+ },
+ {
+  "id": "cianotip",
+  "name": "Cianotip",
+  "names": {
+   "es": "Cianotipo",
+   "en": "Blueprint"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Línies blanques i ombres ratllades sobre paper blau, com un plànol antic.",
+  "descriptions": {
+   "es": "Líneas blancas y sombras rayadas sobre papel azul, como un plano antiguo.",
+   "en": "White lines and hatched shadows on blue paper, like an old blueprint."
+  },
+  "tags": [
+   "dibuix",
+   "plànol",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/cianotip/cianotip.rspreset",
+  "sha256": "c854718acb8cc1e6507c5d88c89cc6cd77efac08cd81cee82c14eb10bece006c",
+  "size": 84998,
+  "image": "estils/cianotip/exemple.webp"
+ },
+ {
+  "id": "ciberpunk",
+  "name": "Ciberpunk",
+  "names": {
+   "es": "Ciberpunk",
+   "en": "Cyberpunk"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Fons fosc, contorns cian i ombres magenta.",
+  "descriptions": {
+   "es": "Fondo oscuro, contornos cian y sombras magenta.",
+   "en": "Dark background, cyan outlines and magenta shadows."
+  },
+  "tags": [
+   "ficció",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/ciberpunk/ciberpunk.rspreset",
+  "sha256": "001b3b0273a3d3e3d8426f85747836e8b6003b380cb00e56bfa09575bfc30366",
+  "size": 34338,
+  "image": "estils/ciberpunk/exemple.webp"
+ },
+ {
+  "id": "ciencia-ficcio-retro",
+  "name": "Ciència-ficció retro",
+  "names": {
+   "es": "Ciencia ficción retro",
+   "en": "Retro science fiction"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Cel taronja, superfícies de color sorra i ombres blau verdós.",
+  "descriptions": {
+   "es": "Cielo naranja, superficies color arena y sombras azul verdoso.",
+   "en": "Orange sky, sand-coloured surfaces and teal shadows."
+  },
+  "tags": [
+   "ficció",
+   "retro"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/ciencia-ficcio-retro/ciencia-ficcio-retro.rspreset",
+  "sha256": "2ad6b5e36a293dd2680eb6606b6299a54d1ac84e260eb35a190fa9e754a58a82",
+  "size": 78875,
+  "image": "estils/ciencia-ficcio-retro/exemple.webp"
+ },
+ {
+  "id": "clau-baixa-1990",
+  "name": "Clau baixa · 1990",
+  "names": {
+   "es": "Clave baja · 1990",
+   "en": "Low key · 1990"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Producte que surt d'un fons gairebé negre.",
+  "descriptions": {
+   "es": "Producto que emerge de un fondo casi negro.",
+   "en": "A product emerging from a nearly black background."
+  },
+  "tags": [
+   "producte",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/clau-baixa-1990/clau-baixa-1990.rspreset",
+  "sha256": "f137f7fb2f7487a5ba0cfeb0e0fdee9f9481c4fee8d717f0fdf14786e1c73201",
+  "size": 25193,
+  "image": "estils/clau-baixa-1990/exemple.webp"
+ },
+ {
+  "id": "color-d-estudi-1936",
+  "name": "Color d'estudi · 1936",
+  "names": {
+   "es": "Color de estudio · 1936",
+   "en": "Studio colour · 1936"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors intensos i ombra dura sobre un fons verd blavós.",
+  "descriptions": {
+   "es": "Colores intensos y sombra dura sobre un fondo verde azulado.",
+   "en": "Rich colours and a hard shadow on a teal background."
+  },
+  "tags": [
+   "producte",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/color-d-estudi-1936/color-d-estudi-1936.rspreset",
+  "sha256": "a2408d2ebe80160b8488f76f649298439016d1f91ab6b269aae357cb32f934a4",
+  "size": 940644,
+  "image": "estils/color-d-estudi-1936/exemple.webp"
+ },
+ {
+  "id": "color-dur-1975",
+  "name": "Color dur · 1975",
+  "names": {
+   "es": "Color duro · 1975",
+   "en": "Hard colour · 1975"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors plans i molt saturats, amb ombra negra sobre un fons turquesa.",
+  "descriptions": {
+   "es": "Colores planos y muy saturados, con sombra negra sobre un fondo turquesa.",
+   "en": "Flat, very saturated colours with a black shadow on turquoise."
+  },
+  "tags": [
+   "producte",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/color-dur-1975/color-dur-1975.rspreset",
+  "sha256": "c2b9b4f6ed58d0817556caa0a0f23af77407924008442ce774e613c90306f952",
+  "size": 28181,
+  "image": "estils/color-dur-1975/exemple.webp"
+ },
+ {
+  "id": "color-pallid-1980",
+  "name": "Color pàl·lid · 1980",
+  "names": {
+   "es": "Color pálido · 1980",
+   "en": "Pale colour · 1980"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors clars i poc contrast, com una còpia en paper.",
+  "descriptions": {
+   "es": "Colores claros y poco contraste, como una copia en papel.",
+   "en": "Light colours and low contrast, like a paper print."
+  },
+  "tags": [
+   "arquitectura",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/color-pallid-1980/color-pallid-1980.rspreset",
+  "sha256": "fd118aaea4f43bf48e90b098a561fcc9fee57191216483295b2ec01f74ebbf76",
+  "size": 969804,
+  "image": "estils/color-pallid-1980/exemple.webp"
+ },
+ {
+  "id": "comic-america",
+  "name": "Còmic americà",
+  "names": {
+   "es": "Cómic americano",
+   "en": "American comic"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Els colors del model amb contorn gruixut i ombres de punts.",
+  "descriptions": {
+   "es": "Los colores del modelo con contorno grueso y sombras de puntos.",
+   "en": "The model's own colours with thick outlines and dotted shadows."
+  },
+  "tags": [
+   "còmic",
+   "contorns",
+   "colors del model"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/comic-america/comic-america.rspreset",
+  "sha256": "06c4086c8b3f88de095399faccfd2ec228da48e0d80339ea738ae50b2a5b1727",
+  "size": 62407,
+  "image": "estils/comic-america/exemple.webp"
+ },
+ {
+  "id": "constructivisme",
+  "name": "Constructivisme",
+  "names": {
+   "es": "Constructivismo",
+   "en": "Constructivism"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Fons vermell, superfícies crues i ombres negres, com un cartell dels anys vint.",
+  "descriptions": {
+   "es": "Fondo rojo, superficies crudas y sombras negras, como un cartel de los años veinte.",
+   "en": "Red background, off-white surfaces and black shadows, like a 1920s poster."
+  },
+  "tags": [
+   "avantguardes",
+   "cartell",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/constructivisme/constructivisme.rspreset",
+  "sha256": "5f60081b23fa166614e76b295e7a6fcfed3388a498f4106d9a6d70002f063f96",
+  "size": 74460,
+  "image": "estils/constructivisme/exemple.webp"
+ },
+ {
+  "id": "diapositiva-de-color-1958",
+  "name": "Diapositiva de color · 1958",
+  "names": {
+   "es": "Diapositiva en color · 1958",
+   "en": "Colour slide · 1958"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Cel blau profund i colors saturats, com una diapositiva.",
+  "descriptions": {
+   "es": "Cielo azul profundo y colores saturados, como una diapositiva.",
+   "en": "Deep blue sky and saturated colours, like a slide."
+  },
+  "tags": [
+   "arquitectura",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/diapositiva-de-color-1958/diapositiva-de-color-1958.rspreset",
+  "sha256": "7852568a6e6eebb151f5ab037b280fa1155665a37a537c197bcd16ea26b35cbb",
+  "size": 979674,
+  "image": "estils/diapositiva-de-color-1958/exemple.webp"
+ },
+ {
+  "id": "expressionisme",
+  "name": "Expressionisme",
+  "names": {
+   "es": "Expresionismo",
+   "en": "Expressionism"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors forts, traç gruixut i irregular, sobre tela.",
+  "descriptions": {
+   "es": "Colores fuertes, trazo grueso e irregular, sobre lienzo.",
+   "en": "Strong colours and thick, uneven strokes, on canvas."
+  },
+  "tags": [
+   "avantguardes",
+   "pintura"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/expressionisme/expressionisme.rspreset",
+  "sha256": "338dd8b63dc441858dc67c5f79f7b44bba5b22a17a26584627e84588ba5ca0a5",
+  "size": 72325,
+  "image": "estils/expressionisme/exemple.webp"
+ },
+ {
+  "id": "gran-format-fred-1995",
+  "name": "Gran format fred · 1995",
+  "names": {
+   "es": "Gran formato frío · 1995",
+   "en": "Cool large format · 1995"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Color fred i nítid, amb llum de cel ennuvolat.",
+  "descriptions": {
+   "es": "Color frío y nítido, con luz de cielo nublado.",
+   "en": "Cool, crisp colour under an overcast sky."
+  },
+  "tags": [
+   "arquitectura",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/gran-format-fred-1995/gran-format-fred-1995.rspreset",
+  "sha256": "29eca5290156c799a584e8352a628da016101fb86c5a3f43138b8e18fad9a381",
+  "size": 74654,
+  "image": "estils/gran-format-fred-1995/exemple.webp"
+ },
+ {
+  "id": "gravat-antic",
+  "name": "Gravat antic",
+  "names": {
+   "es": "Grabado antiguo",
+   "en": "Old engraving"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Línies fines i ombres ratllades de color sèpia sobre paper vell.",
+  "descriptions": {
+   "es": "Líneas finas y sombras rayadas en sepia sobre papel viejo.",
+   "en": "Fine lines and hatched sepia shadows on old paper."
+  },
+  "tags": [
+   "gravat",
+   "dibuix"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/gravat-antic/gravat-antic.rspreset",
+  "sha256": "2bcb3d4d77679fa14b04787b27226c4af2ee15dba85f5303819b8c4d45c5d1ef",
+  "size": 87834,
+  "image": "estils/gravat-antic/exemple.webp"
+ },
+ {
+  "id": "hippy",
+  "name": "Hippy",
+  "names": {
+   "es": "Hippy",
+   "en": "Hippy"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Taronja, groc i ombres lila, amb taques d'aquarel·la.",
+  "descriptions": {
+   "es": "Naranja, amarillo y sombras lila, con manchas de acuarela.",
+   "en": "Orange, yellow and purple shadows, with watercolour stains."
+  },
+  "tags": [
+   "retro",
+   "aquarel·la"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/hippy/hippy.rspreset",
+  "sha256": "08c79114a2e80471eeb963025f05cb8f36202322e6d7d7db49b82f606b07979e",
+  "size": 55561,
+  "image": "estils/hippy/exemple.webp"
+ },
+ {
+  "id": "immobiliari-lluminos-2015",
+  "name": "Immobiliari lluminós · 2015",
+  "names": {
+   "es": "Inmobiliario luminoso · 2015",
+   "en": "Bright real estate · 2015"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Clar i alegre, amb cel blau, núvols i ombres suaus.",
+  "descriptions": {
+   "es": "Claro y alegre, con cielo azul, nubes y sombras suaves.",
+   "en": "Bright and cheerful, with blue sky, clouds and soft shadows."
+  },
+  "tags": [
+   "arquitectura",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/immobiliari-lluminos-2015/immobiliari-lluminos-2015.rspreset",
+  "sha256": "f817015daa50e68a01cafd456fab4972b83a5adb7026fa11ee2462396f391b5e",
+  "size": 78255,
+  "image": "estils/immobiliari-lluminos-2015/exemple.webp"
+ },
+ {
+  "id": "instantania-1975",
+  "name": "Instantània · 1975",
+  "names": {
+   "es": "Instantánea · 1975",
+   "en": "Instant photo · 1975"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors descolorits cap al verd, vores fosques i una mica de resplendor.",
+  "descriptions": {
+   "es": "Colores desvaídos hacia el verde, bordes oscuros y algo de resplandor.",
+   "en": "Faded, greenish colours, dark edges and a slight glow."
+  },
+  "tags": [
+   "arquitectura",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/instantania-1975/instantania-1975.rspreset",
+  "sha256": "c9b47528ef94de060ec8079cb286c4d9edf7248e6d80a2c0bab9a85d8432ed9f",
+  "size": 977521,
+  "image": "estils/instantania-1975/exemple.webp"
+ },
+ {
+  "id": "linia-clara",
+  "name": "Línia clara",
+  "names": {
+   "es": "Línea clara",
+   "en": "Clear line"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Els colors del model, més vius, amb contorn negre i cel blau clar, com un còmic europeu.",
+  "descriptions": {
+   "es": "Los colores del modelo, más vivos, con contorno negro y cielo azul claro, como un cómic europeo.",
+   "en": "The model's own colours, made brighter, with black outlines and a pale blue sky, like a European comic."
+  },
+  "tags": [
+   "còmic",
+   "contorns",
+   "colors del model"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/linia-clara/linia-clara.rspreset",
+  "sha256": "3d1bdb32bd775601f57bc6928b490f22d23ddf759e3a000bf63d2596a21478c5",
+  "size": 52647,
+  "image": "estils/linia-clara/exemple.webp"
+ },
+ {
+  "id": "linogravat",
+  "name": "Linogravat",
+  "names": {
+   "es": "Linograbado",
+   "en": "Linocut"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Traç negre molt gruixut i ombres ratllades sobre paper cru.",
+  "descriptions": {
+   "es": "Trazo negro muy grueso y sombras rayadas sobre papel crudo.",
+   "en": "Very thick black strokes and hatched shadows on off-white paper."
+  },
+  "tags": [
+   "gravat",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/linogravat/linogravat.rspreset",
+  "sha256": "ea6d0aae0dbb830e23d4e6356a33f9539b78895afe5906c86cab959e130f2891",
+  "size": 97617,
+  "image": "estils/linogravat/exemple.webp"
+ },
+ {
+  "id": "manga",
+  "name": "Manga",
+  "names": {},
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i negre, amb les ombres fetes de punts.",
+  "descriptions": {
+   "es": "Blanco y negro, con las sombras hechas de puntos.",
+   "en": "Black and white, with shadows made of dots."
+  },
+  "tags": [
+   "còmic",
+   "blanc i negre",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/manga/manga.rspreset",
+  "sha256": "6e7447b3272c2d72b796c0a3dce34caf316fd9f8974dcf69c6248de00ab67c2e",
+  "size": 42662,
+  "image": "estils/manga/exemple.webp"
+ },
+ {
+  "id": "maqueta-de-carto",
+  "name": "Maqueta de cartó",
+  "names": {
+   "es": "Maqueta de cartón",
+   "en": "Cardboard model"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Tot de color cartó, sense contorns, com una maqueta.",
+  "descriptions": {
+   "es": "Todo de color cartón, sin contornos, como una maqueta.",
+   "en": "Everything in cardboard brown, with no outlines, like a model."
+  },
+  "tags": [
+   "maqueta"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/maqueta-de-carto/maqueta-de-carto.rspreset",
+  "sha256": "061963e5b984b5bbd813c4ab332a1720366ca7034a70910b036899572e9b13ce",
+  "size": 79389,
+  "image": "estils/maqueta-de-carto/exemple.webp"
+ },
+ {
+  "id": "memphis",
+  "name": "Memphis",
+  "names": {
+   "es": "Memphis",
+   "en": "Memphis"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Rosa i verd aigua, amb contorn negre i ombres de trama creuada.",
+  "descriptions": {
+   "es": "Rosa y verde agua, con contorno negro y sombras de trama cruzada.",
+   "en": "Pink and aqua, with black outlines and cross-hatched shadows."
+  },
+  "tags": [
+   "retro",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/memphis/memphis.rspreset",
+  "sha256": "cdbd83addd1311702ca8ae8b3c81f1e1ee481131c33fec602aee334bf34dba27",
+  "size": 48066,
+  "image": "estils/memphis/exemple.webp"
+ },
+ {
+  "id": "modern-de-revista-1955",
+  "name": "Modern de revista · 1955",
+  "names": {
+   "es": "Moderno de revista · 1955",
+   "en": "Magazine modern · 1955"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i negre amb el cel gairebé negre i l'edifici molt clar.",
+  "descriptions": {
+   "es": "Blanco y negro con el cielo casi negro y el edificio muy claro.",
+   "en": "Black and white, with a nearly black sky and a bright building."
+  },
+  "tags": [
+   "arquitectura",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/modern-de-revista-1955/modern-de-revista-1955.rspreset",
+  "sha256": "eb87d76517c9e6bf64510d563635393f5f8222937a13209767a4a19926fed37b",
+  "size": 1233286,
+  "image": "estils/modern-de-revista-1955/exemple.webp"
+ },
+ {
+  "id": "nit-amb-boira-1932",
+  "name": "Nit amb boira · 1932",
+  "names": {
+   "es": "Noche con niebla · 1932",
+   "en": "Foggy night · 1932"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Nit en blanc i negre, amb boira i els llums encesos que brillen. El model ha de tenir llums encesos.",
+  "descriptions": {
+   "es": "Noche en blanco y negro, con niebla y luces encendidas que brillan. El modelo debe tener luces encendidas.",
+   "en": "Night in black and white, with fog and glowing lamps. The model needs lamps that are on."
+  },
+  "tags": [
+   "arquitectura",
+   "blanc i negre",
+   "nit"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/nit-amb-boira-1932/nit-amb-boira-1932.rspreset",
+  "sha256": "5080473a4b5626a3a48969a5eef1cff9010512bdf8a55aa31d187a16e8bda1f2",
+  "size": 947694,
+  "image": "estils/nit-amb-boira-1932/exemple.webp"
+ },
+ {
+  "id": "noir",
+  "name": "Noir",
+  "names": {
+   "es": "Noir",
+   "en": "Noir"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Només blanc i negre, amb ombres del tot negres.",
+  "descriptions": {
+   "es": "Solo blanco y negro, con sombras totalmente negras.",
+   "en": "Black and white only, with solid black shadows."
+  },
+  "tags": [
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/noir/noir.rspreset",
+  "sha256": "254b2604ac0f549b2911bcba49afa72af73090014af4c47f9510113aee37d7f6",
+  "size": 21891,
+  "image": "estils/noir/exemple.webp"
+ },
+ {
+  "id": "nova-objectivitat-1928",
+  "name": "Nova objectivitat · 1928",
+  "names": {
+   "es": "Nueva objetividad · 1928",
+   "en": "New Objectivity · 1928"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Objectes en blanc i negre, amb llum dura sobre un fons gris.",
+  "descriptions": {
+   "es": "Objetos en blanco y negro, con luz dura sobre un fondo gris.",
+   "en": "Objects in black and white, hard light on a grey background."
+  },
+  "tags": [
+   "producte",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/nova-objectivitat-1928/nova-objectivitat-1928.rspreset",
+  "sha256": "7993bb2c466925693891e5c7dbb0242f6602a3ff2051f97cf1618cdd0afa0fe1",
+  "size": 931834,
+  "image": "estils/nova-objectivitat-1928/exemple.webp"
+ },
+ {
+  "id": "nova-visio-1927",
+  "name": "Nova visió · 1927",
+  "names": {
+   "es": "Nueva visión · 1927",
+   "en": "New Vision · 1927"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i negre amb sol dur i ombres marcades. Prova una vista des de baix.",
+  "descriptions": {
+   "es": "Blanco y negro con sol duro y sombras marcadas. Prueba una vista desde abajo.",
+   "en": "Black and white with hard sun and strong shadows. Try a view from below."
+  },
+  "tags": [
+   "arquitectura",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/nova-visio-1927/nova-visio-1927.rspreset",
+  "sha256": "c8746884fb0697337b0422d4dfc7e04fd1ae7bbcf9f17d659367e1564a15fb26",
+  "size": 952072,
+  "image": "estils/nova-visio-1927/exemple.webp"
+ },
+ {
+  "id": "pastel-digital-2015",
+  "name": "Pastel digital · 2015",
+  "names": {
+   "es": "Pastel digital · 2015",
+   "en": "Digital pastel · 2015"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Colors suaus i ombra lleugera sobre un fons rosat.",
+  "descriptions": {
+   "es": "Colores suaves y sombra ligera sobre un fondo rosado.",
+   "en": "Soft colours and a light shadow on a pink background."
+  },
+  "tags": [
+   "producte",
+   "publicitat",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/pastel-digital-2015/pastel-digital-2015.rspreset",
+  "sha256": "8612619e36f4b27db57b64197dcbe745cd7d67acf7d3f84c7183dcbd8abe35e3",
+  "size": 26767,
+  "image": "estils/pastel-digital-2015/exemple.webp"
+ },
+ {
+  "id": "pintura-metafisica",
+  "name": "Pintura metafísica",
+  "names": {
+   "es": "Pintura metafísica",
+   "en": "Metaphysical painting"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Cel verd, llum baixa i ombres llargues. Segons la vista, una gran part pot quedar a l'ombra.",
+  "descriptions": {
+   "es": "Cielo verde, luz baja y sombras largas. Según la vista, gran parte puede quedar en sombra.",
+   "en": "Green sky, low light and long shadows. In some views much of the picture may fall in shadow."
+  },
+  "tags": [
+   "avantguardes",
+   "pintura"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/pintura-metafisica/pintura-metafisica.rspreset",
+  "sha256": "5b76dadece8e40959d809235c5f821a4f36e4e52557da9f4178a68bfb6569d51",
+  "size": 64275,
+  "image": "estils/pintura-metafisica/exemple.webp"
+ },
+ {
+  "id": "pissarra",
+  "name": "Pissarra",
+  "names": {
+   "es": "Pizarra",
+   "en": "Blackboard"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Línies i ombres ratllades de guix sobre una pissarra verda.",
+  "descriptions": {
+   "es": "Líneas y sombras rayadas de tiza sobre una pizarra verde.",
+   "en": "Chalk lines and hatched shadows on a green board."
+  },
+  "tags": [
+   "dibuix",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/pissarra/pissarra.rspreset",
+  "sha256": "72095da4cdd528aedbb04ea72bcc5302ee046a1b04f02262a228cf089f3d4e2c",
+  "size": 83771,
+  "image": "estils/pissarra/exemple.webp"
+ },
+ {
+  "id": "placa-de-color-1975",
+  "name": "Placa de color · 1975",
+  "names": {
+   "es": "Placa en color · 1975",
+   "en": "Colour plate · 1975"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Color natural i equilibrat, amb detall a les llums i a les ombres. Millor amb el sol baix de la tarda.",
+  "descriptions": {
+   "es": "Color natural y equilibrado, con detalle en luces y sombras. Mejor con el sol bajo de la tarde.",
+   "en": "Natural, balanced colour with detail in lights and shadows. Best with a low afternoon sun."
+  },
+  "tags": [
+   "arquitectura",
+   "color"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/placa-de-color-1975/placa-de-color-1975.rspreset",
+  "sha256": "2762ce2f886b40697919c366a6930753d8e29036f14bae7337e7fb33c7ca49d4",
+  "size": 76173,
+  "image": "estils/placa-de-color-1975/exemple.webp"
+ },
+ {
+  "id": "planol-tecnic",
+  "name": "Plànol tècnic",
+  "names": {
+   "es": "Plano técnico",
+   "en": "Technical drawing"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Línia fina i ombres ratllades de color gris sobre blanc. No hi afegeix cotes.",
+  "descriptions": {
+   "es": "Línea fina y sombras rayadas en gris sobre blanco. No añade cotas.",
+   "en": "Fine lines and grey hatched shadows on white. It adds no dimensions."
+  },
+  "tags": [
+   "dibuix",
+   "plànol"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/planol-tecnic/planol-tecnic.rspreset",
+  "sha256": "c7b795475edc42f3bf14070af75e1ca04a04cd1b9e3a5a194fc043814bfd30b8",
+  "size": 18903,
+  "image": "estils/planol-tecnic/exemple.webp"
+ },
+ {
+  "id": "plati-pictorialista-1900",
+  "name": "Platí pictorialista · 1900",
+  "names": {
+   "es": "Platino pictorialista · 1900",
+   "en": "Pictorialist platinum · 1900"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Grisos càlids i suaus, amb boira i gra de paper. Millor amb sol de matí.",
+  "descriptions": {
+   "es": "Grises cálidos y suaves, con niebla y grano de papel. Mejor con sol de mañana.",
+   "en": "Soft, warm greys with haze and paper grain. Best with morning sun."
+  },
+  "tags": [
+   "arquitectura",
+   "blanc i negre",
+   "boira"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/plati-pictorialista-1900/plati-pictorialista-1900.rspreset",
+  "sha256": "07433543dc821f24c2939c480e24111e7cc888470d76eead4a93f389ae0f0cb4",
+  "size": 89121,
+  "image": "estils/plati-pictorialista-1900/exemple.webp"
+ },
+ {
+  "id": "pop-art",
+  "name": "Pop art",
+  "names": {
+   "es": "Pop art",
+   "en": "Pop art"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Rosa, groc i ombres blaves, plans i molt vius.",
+  "descriptions": {
+   "es": "Rosa, amarillo y sombras azules, planos y muy vivos.",
+   "en": "Pink, yellow and blue shadows, flat and very bright."
+  },
+  "tags": [
+   "cartell",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/pop-art/pop-art.rspreset",
+  "sha256": "31764c8ae5dccbbecb604cc5c94825df91869b30d8400dd6990d0a07458a343d",
+  "size": 33725,
+  "image": "estils/pop-art/exemple.webp"
+ },
+ {
+  "id": "retolador-d-arquitecte",
+  "name": "Retolador d'arquitecte",
+  "names": {
+   "es": "Rotulador de arquitecto",
+   "en": "Architect's marker"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Els colors del model, suaus, amb traç de retolador sobre blanc.",
+  "descriptions": {
+   "es": "Los colores del modelo, suaves, con trazo de rotulador sobre blanco.",
+   "en": "The model's own colours, softened, with marker strokes on white."
+  },
+  "tags": [
+   "dibuix",
+   "colors del model"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/retolador-d-arquitecte/retolador-d-arquitecte.rspreset",
+  "sha256": "97fea98fcb50342f040386d923bb11f42e5bfb2359abed4821c89838c3b70850",
+  "size": 56085,
+  "image": "estils/retolador-d-arquitecte/exemple.webp"
+ },
+ {
+  "id": "stencil",
+  "name": "Stencil",
+  "names": {
+   "es": "Stencil",
+   "en": "Stencil"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Ombres negres retallades sobre una paret rugosa, sense contorns.",
+  "descriptions": {
+   "es": "Sombras negras recortadas sobre una pared rugosa, sin contornos.",
+   "en": "Black cut-out shadows on a rough wall, with no outlines."
+  },
+  "tags": [
+   "cartell",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/stencil/stencil.rspreset",
+  "sha256": "338f4949734aaab469b2673de111a36247d511dcfee3d8ef408d7815446c6d1e",
+  "size": 82811,
+  "image": "estils/stencil/exemple.webp"
+ },
+ {
+  "id": "tinta-i-trama",
+  "name": "Tinta i trama",
+  "names": {
+   "es": "Tinta y trama",
+   "en": "Ink and hatching"
+  },
+  "category": "dibuix",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Tinta negra sobre paper, amb ombres de trama creuada.",
+  "descriptions": {
+   "es": "Tinta negra sobre papel, con sombras de trama cruzada.",
+   "en": "Black ink on paper, with cross-hatched shadows."
+  },
+  "tags": [
+   "dibuix",
+   "contorns"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/tinta-i-trama/tinta-i-trama.rspreset",
+  "sha256": "e7910c4133f8a3229fb848fae0481b4dc18a36efbeb3f6bebcfa3fbffd007b26",
+  "size": 85265,
+  "image": "estils/tinta-i-trama/exemple.webp"
+ },
+ {
+  "id": "tipologia-industrial-1965",
+  "name": "Tipologia industrial · 1965",
+  "names": {
+   "es": "Tipología industrial · 1965",
+   "en": "Industrial typology · 1965"
+  },
+  "category": "fotografia",
+  "author": "moominot",
+  "author_url": "https://github.com/moominot",
+  "description": "Blanc i negre neutre, amb llum de dia ennuvolat i el cel llis. Prova una vista frontal.",
+  "descriptions": {
+   "es": "Blanco y negro neutro, con luz de día nublado y el cielo liso. Prueba una vista frontal.",
+   "en": "Neutral black and white, overcast light and a plain sky. Try a frontal view."
+  },
+  "tags": [
+   "arquitectura",
+   "blanc i negre"
+  ],
+  "render_studio": "0.39.0",
+  "file": "estils/tipologia-industrial-1965/tipologia-industrial-1965.rspreset",
+  "sha256": "5b9696abb400bfc45a13fe7f76085524e47d627f6fdca2c5e09877a93c9ff679",
+  "size": 947574,
+  "image": "estils/tipologia-industrial-1965/exemple.webp"
+ }
+]
