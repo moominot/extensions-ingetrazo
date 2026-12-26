@@ -1,7 +1,7 @@
 [
  {"slug": "render-studio", "img": "llum-interior", "ids": ["render_studio"], "repo": "ingetrazo-render-studio",
   "frase": {"ca": "Tria una llum, mira-ho en viu i fes la captura.", "es": "Elige una luz, míralo en vivo y haz la captura.", "en": "Pick a light, see it live and render."}},
- {"slug": "biblioteca", "img": "biblioteca-programa", "ids": ["asset_manager", "ikea_models", "bim_finder"], "repo": "ingetrazo-skp-dc-import",
+ {"slug": "biblioteca", "img": "biblioteca-programa", "ids": ["asset_manager", "ikea_models", "bim_finder"], "repo": "ingetrazo-asset-library",
   "frase": {"ca": "Models, materials, fons i llums a mà.", "es": "Modelos, materiales, fondos y luces a mano.", "en": "Models, materials, backgrounds and lights at hand."}},
  {"slug": "tour-360", "img": "tour", "ids": ["visita_virtual"], "repo": "ingetrazo-render-studio-tour",
   "frase": {"ca": "Una visita virtual del projecte en un sol fitxer.", "es": "Una visita virtual del proyecto en un solo archivo.", "en": "A virtual tour of the project in a single file."}},

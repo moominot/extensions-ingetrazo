@@ -1,7 +1,7 @@
 {
  "asset_manager": {
   "avancada": "0.10.0",
-  "zip": "https://github.com/moominot/ingetrazo-skp-dc-import/releases/download/asset_manager-v0.10.0/asset_manager-0.10.0.zip",
+  "zip": "https://github.com/moominot/ingetrazo-asset-library/releases/download/v0.10.0/asset_manager-0.10.0.zip",
   "oficial": "0.10.0"
  },
  "bim_finder": {
@@ -27,7 +27,7 @@
  "plant_studio": {
   "avancada": "0.3.1",
   "zip": "https://github.com/moominot/ingetrazo-plant-studio/releases/download/v0.3.1/plant_studio-0.3.1.zip",
-  "oficial": null
+  "oficial": "0.3.1"
  },
  "render_studio": {
   "avancada": "0.39.0",
@@ -37,6 +37,6 @@
  "visita_virtual": {
   "avancada": "0.6.1",
   "zip": "https://github.com/moominot/ingetrazo-render-studio-tour/releases/download/v0.6.1/render_studio_360_tour-0.6.1.zip",
-  "oficial": "0.5.2"
+  "oficial": "0.6.1"
  }
 }
